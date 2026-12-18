@@ -106,10 +106,6 @@ Fig. 1 also uses Sentinel-2, Natural Earth and Esri World Imagery downloads, mad
 | S11, S12 | `5_field_imagery/rq3_models_v1/rq3_05_robustness.py` | `rq3_robustness_v1.csv` |
 | Figs. S1 to S4 | `supplement/scripts/make_figS1_clock_v1.py` to `make_figS4_plot_contrasts_v1.py` | PNG and plotted-values CSV in `supplement/figs/` |
 
-## Reproducibility check
-
-The stored outputs were produced during the analysis. Before release, the whole pipeline was rerun from the raw files in a fresh Python 3.13 environment with the versions in `requirements.txt`. The water-input, product-agreement and dry-alarm steps (pipeline steps 1 to 9) ran without errors, all of their checks passed, and their outputs matched the stored outputs to within about 1e-12, apart from the fitted drying e-folding times (absolute differences up to 0.0009, from the curve-fitting routine). The field-imagery steps and the figure scripts were not rerun for this release; their stored outputs are those reported in the paper.
-
 ## Data
 
 Columns and units of the main files are described in [DATA_DICTIONARY.md](DATA_DICTIONARY.md).
