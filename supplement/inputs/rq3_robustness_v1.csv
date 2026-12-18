@@ -1,0 +1,43 @@
+check,target,what,n,value,lo,hi
+change_R,shallow,M1_products,164,0.423,0.267,0.562
+change_R,shallow,M2_products+PS,164,0.497,0.344,0.622
+change_R,shallow,DIFF M2 - M1,164,0.074,-0.06,0.2
+change_R,profile,M1_products,183,0.58,0.143,0.787
+change_R,profile,M2_products+PS,183,0.644,0.392,0.788
+change_R,profile,DIFF M2 - M1,183,0.064,-0.078,0.336
+perm_importance_dropR,shallow,seasonality,214,-0.008,-0.037,0.021
+perm_importance_dropR,shallow,products,214,-0.04,-0.064,-0.017
+perm_importance_dropR,shallow,rain_ETo,214,0.107,0.059,0.144
+perm_importance_dropR,shallow,PS_indices,214,-0.124,-0.192,-0.053
+perm_importance_dropR,shallow,PS_index_anomalies,214,0.033,-0.023,0.089
+perm_importance_dropR,shallow,PS_bands,214,0.453,0.374,0.564
+perm_importance_dropR,profile,seasonality,240,0.007,0.001,0.012
+perm_importance_dropR,profile,products,240,0.167,0.127,0.207
+perm_importance_dropR,profile,rain_ETo,240,0.033,0.019,0.048
+perm_importance_dropR,profile,PS_indices,240,0.026,0.011,0.039
+perm_importance_dropR,profile,PS_index_anomalies,240,0.138,0.1,0.177
+perm_importance_dropR,profile,PS_bands,240,0.056,0.034,0.078
+driest_plot_accuracy,profile level,lowest NDVI | 2023,16,0.0,0.333,
+driest_plot_accuracy,profile level,lowest NDVI | 2024,35,0.429,0.333,
+driest_plot_accuracy,profile level,lowest NDVI | 2025,24,1.0,0.333,
+driest_plot_accuracy,profile level,lowest NDVI | all,75,0.52,0.333,
+probe_driest_share,profile level,lowest NDVI | probe picks Dryland,75,0.787,,
+image_driest_share,profile level,lowest NDVI | image picks Dryland,75,0.52,,
+driest_plot_accuracy,profile level,lowest NDRE | 2023,16,0.0,0.333,
+driest_plot_accuracy,profile level,lowest NDRE | 2024,35,0.343,0.333,
+driest_plot_accuracy,profile level,lowest NDRE | 2025,24,1.0,0.333,
+driest_plot_accuracy,profile level,lowest NDRE | all,75,0.48,0.333,
+probe_driest_share,profile level,lowest NDRE | probe picks Dryland,75,0.787,,
+image_driest_share,profile level,lowest NDRE | image picks Dryland,75,0.493,,
+driest_plot_accuracy,profile level,highest NDWI(green-NIR) | 2023,16,0.0,0.333,
+driest_plot_accuracy,profile level,highest NDWI(green-NIR) | 2024,35,0.429,0.333,
+driest_plot_accuracy,profile level,highest NDWI(green-NIR) | 2025,24,1.0,0.333,
+driest_plot_accuracy,profile level,highest NDWI(green-NIR) | all,75,0.52,0.333,
+probe_driest_share,profile level,highest NDWI(green-NIR) | probe picks Dryland,75,0.787,,
+image_driest_share,profile level,highest NDWI(green-NIR) | image picks Dryland,75,0.52,,
+irrigated_minus_dryland_R,profile level,ps_ndvi_mean | 2023,16,-0.478,,
+irrigated_minus_dryland_R,profile level,ps_ndvi_mean | 2024,35,-0.713,,
+irrigated_minus_dryland_R,profile level,ps_ndvi_mean | 2025,24,0.153,,
+irrigated_minus_dryland_R,profile level,ps_ndre_mean | 2023,16,-0.448,,
+irrigated_minus_dryland_R,profile level,ps_ndre_mean | 2024,35,-0.708,,
+irrigated_minus_dryland_R,profile level,ps_ndre_mean | 2025,24,-0.172,,

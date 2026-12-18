@@ -1,0 +1,14 @@
+polygon_id,treatment_label_in_shapefile,plot_type,area_m2,area_ha,source_crs
+1,AquaSpy,major,310.107,0.031011,EPSG:32620
+11,AquaSpy,internal,50.377,0.005038,EPSG:32620
+12,AquaSpy,internal,48.348,0.004835,EPSG:32620
+13,AquaSpy,internal,51.185,0.005118,EPSG:32620
+14,AquaSpy,internal,50.060,0.005006,EPSG:32620
+3,DrayLand,major,216.840,0.021684,EPSG:32620
+31,DrayLand,internal,89.818,0.008982,EPSG:32620
+32,DrayLand,internal,87.896,0.008790,EPSG:32620
+2,Water schedule,major,317.809,0.031781,EPSG:32620
+21,Water schedule,internal,57.308,0.005731,EPSG:32620
+22,Water schedule,internal,55.899,0.005590,EPSG:32620
+23,Water schedule,internal,54.539,0.005454,EPSG:32620
+24,Water schedule,internal,51.040,0.005104,EPSG:32620

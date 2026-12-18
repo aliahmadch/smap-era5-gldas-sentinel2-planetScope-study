@@ -1,0 +1,55 @@
+panel,plot,year,clock,hours_after_solar_noon,date,onset_hour_file_clock,day_offset
+a,Dryland,2023.0,UTC,1.679,,,
+a,Dryland,2023.0,ADT,4.679,,,
+a,Dryland,2024.0,UTC,1.385,,,
+a,Dryland,2024.0,ADT,4.385,,,
+a,Dryland,2025.0,UTC,-0.468,,,
+a,Dryland,2025.0,ADT,2.532,,,
+a,Water Schedule,2023.0,UTC,2.273,,,
+a,Water Schedule,2023.0,ADT,5.273,,,
+a,Water Schedule,2024.0,UTC,1.682,,,
+a,Water Schedule,2024.0,ADT,4.682,,,
+a,Water Schedule,2025.0,UTC,0.833,,,
+a,Water Schedule,2025.0,ADT,3.833,,,
+a,AquaSpy,2023.0,UTC,1.509,,,
+a,AquaSpy,2023.0,ADT,4.509,,,
+a,AquaSpy,2024.0,UTC,3.296,,,
+a,AquaSpy,2024.0,ADT,6.296,,,
+a,AquaSpy,2025.0,UTC,1.337,,,
+a,AquaSpy,2025.0,ADT,4.337,,,
+b,Water Schedule,,,,2024-07-09,13.5,0.0
+b,Water Schedule,,,,2024-07-15,1.75,1.0
+b,Water Schedule,,,,2024-07-23,8.5,0.0
+b,Water Schedule,,,,2024-07-31,12.5,0.0
+b,Water Schedule,,,,2024-08-08,20.75,-1.0
+b,Water Schedule,,,,2024-08-14,19.0,0.0
+b,Water Schedule,,,,2024-08-27,21.0,0.0
+b,Water Schedule,,,,2024-09-03,14.75,0.0
+b,Water Schedule,,,,2024-09-10,3.75,1.0
+b,Water Schedule,,,,2025-07-11,14.5,0.0
+b,Water Schedule,,,,2025-08-08,17.25,0.0
+b,Water Schedule,,,,2025-08-15,10.75,0.0
+b,Water Schedule,,,,2025-08-22,11.75,0.0
+b,Water Schedule,,,,2025-09-05,15.75,0.0
+b,Water Schedule,,,,2025-09-12,19.25,0.0
+b,AquaSpy,,,,2024-07-09,18.75,0.0
+b,AquaSpy,,,,2024-07-15,21.75,0.0
+b,AquaSpy,,,,2024-07-23,16.75,0.0
+b,AquaSpy,,,,2024-07-29,17.25,0.0
+b,AquaSpy,,,,2024-07-31,17.25,0.0
+b,AquaSpy,,,,2024-08-08,18.5,-1.0
+b,AquaSpy,,,,2024-08-14,0.75,1.0
+b,AquaSpy,,,,2024-08-27,14.25,0.0
+b,AquaSpy,,,,2024-09-03,22.0,0.0
+b,AquaSpy,,,,2024-09-10,20.75,-1.0
+b,AquaSpy,,,,2025-07-11,20.75,0.0
+b,AquaSpy,,,,2025-07-15,11.0,0.0
+b,AquaSpy,,,,2025-07-29,15.5,0.0
+b,AquaSpy,,,,2025-08-08,11.75,0.0
+b,AquaSpy,,,,2025-08-12,12.75,0.0
+b,AquaSpy,,,,2025-08-15,17.25,0.0
+b,AquaSpy,,,,2025-08-22,16.5,0.0
+b,AquaSpy,,,,2025-08-30,13.0,0.0
+b,AquaSpy,,,,2025-09-04,18.25,0.0
+b,AquaSpy,,,,2025-09-10,15.25,0.0
+b,AquaSpy,,,,2025-09-12,15.0,0.0

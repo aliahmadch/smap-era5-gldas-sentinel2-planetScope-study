@@ -1,0 +1,61 @@
+main,target,product,quantity,n_pairs,statistic,estimate,ci_lo,ci_hi,probe_median,product_median
+True,shallow,SMAP_L4,storm jump (z),64,"Spearman rho, probe vs product",0.4825588742399837,0.14120333110427843,0.7243422318140678,0.44708374916790494,1.1225770375978739
+True,shallow,SMAP_L4,storm lag (days),64,median(product - probe),0.0,0.0,0.0,1.0,1.0
+True,shallow,SMAP_L4,storm detected,64,share of probe-detected storms also detected by product,0.926829268292683,0.8235294117647058,1.0,1.0,1.0
+True,shallow,SMAP_L4,drying rate (z/day),44,"Spearman rho, probe vs product",0.24562145536703797,-0.09995676504324592,0.5590360682398577,-0.30497073466834673,-0.21965482652785542
+True,shallow,SMAP_L4,e-folding time tau (days),10,median(product / probe),1.0189962852895034,0.29681161867710015,6.440655293249775,3.1357794483462653,3.3650662881625673
+True,shallow,ERA5_Land,storm jump (z),64,"Spearman rho, probe vs product",0.4304930704811242,0.05663760237514007,0.7212608133191556,0.44708374916790494,0.9541776560949093
+True,shallow,ERA5_Land,storm lag (days),64,median(product - probe),0.0,0.0,0.0,1.0,1.0
+True,shallow,ERA5_Land,storm detected,64,share of probe-detected storms also detected by product,0.8048780487804879,0.6285548172757475,0.9574689716312056,1.0,1.0
+True,shallow,ERA5_Land,drying rate (z/day),44,"Spearman rho, probe vs product",0.15033301701517704,-0.21948061708276992,0.44905130636138657,-0.30497073466834673,-0.27400724464072945
+True,shallow,ERA5_Land,e-folding time tau (days),10,median(product / probe),1.5721122162809702,0.5443166952210295,2.5981688124697935,3.1357794483462653,6.099817757138728
+True,shallow,GLDAS_Noah,storm jump (z),64,"Spearman rho, probe vs product",0.30744925808002,0.020985406195668226,0.5458398305577892,0.44708374916790494,0.5164107975713047
+True,shallow,GLDAS_Noah,storm lag (days),64,median(product - probe),-1.0,-1.0,0.0,1.0,0.0
+True,shallow,GLDAS_Noah,storm detected,64,share of probe-detected storms also detected by product,0.7560975609756098,0.5945734797297297,0.8919350201265093,1.0,1.0
+True,shallow,GLDAS_Noah,drying rate (z/day),44,"Spearman rho, probe vs product",0.38291574376158316,0.013730589259037036,0.6215754693716856,-0.30497073466834673,-0.1566544742240259
+True,shallow,GLDAS_Noah,e-folding time tau (days),8,median(product / probe),1.2319997835250613,0.8921531251153729,3.3617953490067327,3.059510004329117,5.423275339024951
+True,profile,SMAP_L4,storm jump (z),71,"Spearman rho, probe vs product",0.553512590553884,0.26456144226113576,0.7482381205845876,0.13974011864137573,0.15943711833438948
+True,profile,SMAP_L4,storm lag (days),71,median(product - probe),0.0,-1.0,0.0,1.0,1.0
+True,profile,SMAP_L4,storm detected,71,share of probe-detected storms also detected by product,0.7352941176470589,0.5121951219512195,0.9166666666666666,0.0,1.0
+True,profile,SMAP_L4,drying rate (z/day),53,"Spearman rho, probe vs product",0.5597419625194621,0.29066116893471505,0.7245011237183252,-0.0924009001648345,-0.07280245491002646
+True,profile,SMAP_L4,e-folding time tau (days),6,median(product / probe),1.0130803521695912,0.493680175021117,5.772056709154244,11.12739204914749,15.690467216548209
+True,profile,ERA5_Land,storm jump (z),71,"Spearman rho, probe vs product",0.558878521935545,0.2970566006713861,0.7342073316404729,0.13974011864137573,0.2978976715452843
+True,profile,ERA5_Land,storm lag (days),71,median(product - probe),0.0,0.0,0.0,1.0,1.0
+True,profile,ERA5_Land,storm detected,71,share of probe-detected storms also detected by product,0.7941176470588235,0.6051315789473685,0.9393939393939394,0.0,1.0
+True,profile,ERA5_Land,drying rate (z/day),53,"Spearman rho, probe vs product",0.5610321550427368,0.3050688322397224,0.7115141943173163,-0.0924009001648345,-0.07569683880842895
+True,profile,ERA5_Land,e-folding time tau (days),4,,,,,,
+True,profile,GLDAS_Noah,storm jump (z),71,"Spearman rho, probe vs product",0.4012542875992576,0.18197260418289332,0.5659344340801507,0.13974011864137573,0.019454308916822035
+True,profile,GLDAS_Noah,storm lag (days),71,median(product - probe),0.0,-1.0,0.0,1.0,1.0
+True,profile,GLDAS_Noah,storm detected,71,share of probe-detected storms also detected by product,0.6470588235294118,0.4210101867572156,0.8571428571428571,0.0,0.0
+True,profile,GLDAS_Noah,drying rate (z/day),53,"Spearman rho, probe vs product",0.5439371041093469,0.2849374486842478,0.6930474462052794,-0.0924009001648345,-0.07333091868103107
+True,profile,GLDAS_Noah,e-folding time tau (days),3,,,,,,
+False,shallow,SMAP_L4,storm jump (z),106,"Spearman rho, probe vs product",0.5170000518620165,0.24677375371233806,0.7187715945055604,0.6600787819166227,1.1075779809877506
+False,shallow,SMAP_L4,storm lag (days),106,median(product - probe),0.0,0.0,0.0,1.0,1.0
+False,shallow,SMAP_L4,storm detected,106,share of probe-detected storms also detected by product,0.8648648648648649,0.7205882352941176,0.971830985915493,1.0,1.0
+False,shallow,SMAP_L4,drying rate (z/day),55,"Spearman rho, probe vs product",0.2676071611070375,-0.05146116640287606,0.5373338853239724,-0.3133128201929233,-0.23696294925904574
+False,shallow,SMAP_L4,e-folding time tau (days),12,median(product / probe),0.7719792387471227,0.2860525106450163,2.087560752567603,3.23920217509854,4.331924659632747
+False,shallow,ERA5_Land,storm jump (z),106,"Spearman rho, probe vs product",0.5196704806498115,0.2340446658940431,0.7335657648712764,0.6600787819166227,1.279606463108352
+False,shallow,ERA5_Land,storm lag (days),106,median(product - probe),0.0,0.0,0.0,1.0,1.0
+False,shallow,ERA5_Land,storm detected,106,share of probe-detected storms also detected by product,0.8783783783783784,0.7536231884057971,0.9733333333333334,1.0,1.0
+False,shallow,ERA5_Land,drying rate (z/day),55,"Spearman rho, probe vs product",0.3108312920233421,-0.0701631731495478,0.5667663676335049,-0.3133128201929233,-0.32794232837233456
+False,shallow,ERA5_Land,e-folding time tau (days),14,median(product / probe),1.4806330090082827,0.6059086300369785,2.5981688124697935,3.494464808885648,6.099817757138728
+False,shallow,GLDAS_Noah,storm jump (z),106,"Spearman rho, probe vs product",0.399672495725041,0.17598511952366067,0.5976448540777868,0.6600787819166227,0.9168204252034701
+False,shallow,GLDAS_Noah,storm lag (days),106,median(product - probe),-0.5,-1.0,0.0,1.0,0.0
+False,shallow,GLDAS_Noah,storm detected,106,share of probe-detected storms also detected by product,0.7972972972972973,0.6447201159678858,0.9210526315789473,1.0,1.0
+False,shallow,GLDAS_Noah,drying rate (z/day),55,"Spearman rho, probe vs product",0.3015947498575875,-0.12170581866849428,0.6356981529790153,-0.3133128201929233,-0.1603206566265631
+False,shallow,GLDAS_Noah,e-folding time tau (days),12,median(product / probe),1.192217575322366,1.0111819561456674,2.6976987277736066,4.140202884536858,6.746855751015588
+False,profile,SMAP_L4,storm jump (z),113,"Spearman rho, probe vs product",0.6606681679238007,0.4456734210562568,0.8041681817864168,0.1830851775875802,0.23763636175987882
+False,profile,SMAP_L4,storm lag (days),113,median(product - probe),0.0,0.0,0.0,1.0,1.0
+False,profile,SMAP_L4,storm detected,113,share of probe-detected storms also detected by product,0.7704918032786885,0.5961309523809524,0.9063210227272723,1.0,1.0
+False,profile,SMAP_L4,drying rate (z/day),64,"Spearman rho, probe vs product",0.5699697798424679,0.3079193432374,0.7215780331322414,-0.11868277508516514,-0.08631473716424573
+False,profile,SMAP_L4,e-folding time tau (days),8,median(product / probe),0.8007146849107709,0.5387530337491361,5.772056709154244,11.19862820096023,8.80792739485872
+False,profile,ERA5_Land,storm jump (z),113,"Spearman rho, probe vs product",0.6599611572881532,0.47824271498024534,0.784717014026424,0.1830851775875802,0.36646228958166654
+False,profile,ERA5_Land,storm lag (days),113,median(product - probe),0.0,0.0,0.0,1.0,1.0
+False,profile,ERA5_Land,storm detected,113,share of probe-detected storms also detected by product,0.8688524590163934,0.7446684809500247,0.9565523576240048,1.0,1.0
+False,profile,ERA5_Land,drying rate (z/day),64,"Spearman rho, probe vs product",0.5655279811243255,0.3379685091465293,0.694855119601059,-0.11868277508516514,-0.09024105246831293
+False,profile,ERA5_Land,e-folding time tau (days),6,median(product / probe),1.7722448010405696,0.6187484942759723,7.6854406439571745,9.62076187256466,11.227035144463537
+False,profile,GLDAS_Noah,storm jump (z),113,"Spearman rho, probe vs product",0.43686187176655605,0.19645616454955842,0.6384451589849812,0.1830851775875802,0.3508248521916072
+False,profile,GLDAS_Noah,storm lag (days),113,median(product - probe),0.0,0.0,0.0,1.0,1.0
+False,profile,GLDAS_Noah,storm detected,113,share of probe-detected storms also detected by product,0.7377049180327869,0.5540419884169884,0.8919022869022868,1.0,1.0
+False,profile,GLDAS_Noah,drying rate (z/day),64,"Spearman rho, probe vs product",0.5482187036453785,0.31169983987820965,0.677668691664759,-0.11868277508516514,-0.08311588048384635
+False,profile,GLDAS_Noah,e-folding time tau (days),5,median(product / probe),0.6156755225384227,0.5356457834183149,0.7279563438199543,12.150585870799414,6.508410087755861

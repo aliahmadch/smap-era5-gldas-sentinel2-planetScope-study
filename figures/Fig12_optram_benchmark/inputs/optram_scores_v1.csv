@@ -1,0 +1,19 @@
+test,target,method,view,n,n_dates,R,R_lo,R_hi,R_2023,R_2024,R_2025
+A_all_S2_dates,shallow,OPTRAM_linear,level,59,25.0,0.285,0.09,0.427,0.177,0.307,0.11
+A_all_S2_dates,shallow,OPTRAM_linear,anomaly,59,25.0,0.226,-0.058,0.472,0.17,0.279,0.285
+A_all_S2_dates,shallow,OPTRAM_exp,level,59,25.0,0.264,-0.009,0.456,0.179,0.294,0.079
+A_all_S2_dates,shallow,OPTRAM_exp,anomaly,59,25.0,0.235,-0.039,0.498,0.172,0.267,0.333
+A_all_S2_dates,profile,OPTRAM_linear,level,69,25.0,0.316,0.128,0.484,-0.029,-0.253,0.275
+A_all_S2_dates,profile,OPTRAM_linear,anomaly,69,25.0,0.105,-0.205,0.38,-0.052,-0.149,0.348
+A_all_S2_dates,profile,OPTRAM_exp,level,69,25.0,0.329,0.07,0.514,-0.023,-0.262,0.313
+A_all_S2_dates,profile,OPTRAM_exp,anomaly,69,25.0,0.066,-0.274,0.374,0.005,-0.205,0.282
+B_same_rows_as_M2,shallow,OPTRAM_linear,anomaly,70,29.0,0.234,0.105,0.351,,,
+B_same_rows_as_M2,shallow,DIFF R: M2 ridge - OPTRAM_linear,anomaly,70,,0.045,-0.159,0.2,,,
+B_same_rows_as_M2,shallow,OPTRAM_exp,anomaly,70,29.0,0.316,0.159,0.495,,,
+B_same_rows_as_M2,shallow,DIFF R: M2 ridge - OPTRAM_exp,anomaly,70,,-0.037,-0.321,0.204,,,
+B_same_rows_as_M2,shallow,"M2 ridge (products+PS), LOYO",anomaly,70,29.0,0.28,0.075,0.449,,,
+B_same_rows_as_M2,profile,OPTRAM_linear,anomaly,81,29.0,0.159,-0.115,0.384,,,
+B_same_rows_as_M2,profile,DIFF R: M2 ridge - OPTRAM_linear,anomaly,81,,0.534,0.302,0.805,,,
+B_same_rows_as_M2,profile,OPTRAM_exp,anomaly,81,29.0,0.173,-0.045,0.369,,,
+B_same_rows_as_M2,profile,DIFF R: M2 ridge - OPTRAM_exp,anomaly,81,,0.52,0.317,0.748,,,
+B_same_rows_as_M2,profile,"M2 ridge (products+PS), LOYO",anomaly,81,29.0,0.693,0.586,0.791,,,

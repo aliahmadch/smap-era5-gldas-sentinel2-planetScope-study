@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+# licensed or large downloads, fetched by the scripts and not redistributed
+5_field_imagery/planetscope_raw/
+figures/Fig1_study_area/downloads/esri/
+figures/Fig1_study_area/downloads/s2/
+figures/Fig1_study_area/inputs/*_SR_8b_clip_file_format.tif
+# figure formats other than PNG are written by the scripts but not tracked
+figures/*/*.pdf
+figures/*/*.tif
+supplement/figs/*.pdf
+supplement/figs/*.tif
+logs/

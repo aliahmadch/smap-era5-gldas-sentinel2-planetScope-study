@@ -1,0 +1,43 @@
+panel,item,block,target,value,value2,model,features,note,cv
+a,block_rows,All Image Days,profile,240.0,84.0,,,,
+a,block_rows,All Image Days,shallow,214.0,84.0,,,,
+a,block_rows,Sentinel-2 Days,profile,81.0,29.0,,,,
+a,block_rows,Sentinel-2 Days,shallow,70.0,29.0,,,,
+a,block_rows,2024-2025 (RF),profile,195.0,69.0,,,,
+a,block_rows,2024-2025 (RF),shallow,169.0,69.0,,,,
+a,R_LOYO,main,profile,0.336,0.219,ridge,M0_seasonality,hi=0.431,
+a,R_LOYO,main,profile,0.626,0.558,ridge,M1_products,hi=0.686,
+a,R_LOYO,main,profile,0.824,0.778,ridge,M2_products+PS,hi=0.858,
+a,R_LOYO,main,profile,0.57,0.466,ridge,M2_PS_only,hi=0.656,
+a,R_LOYO,S2_days,profile,0.037,-0.312,ridge,M1_products,hi=0.306,
+a,R_LOYO,S2_days,profile,0.693,0.579,ridge,M2_products+PS,hi=0.786,
+a,R_LOYO,S2_days,profile,0.679,0.564,ridge,M3_products+PS+S2,hi=0.776,
+a,R_LOYO,irrigation_2024_25,profile,0.654,0.559,rf,M2_products+PS,hi=0.733,
+a,R_LOYO,irrigation_2024_25,profile,0.669,0.577,rf,M2_products+PS+irrigation,hi=0.742,
+a,R_LOYO,main,shallow,-0.124,-0.232,ridge,M0_seasonality,hi=-0.026,
+a,R_LOYO,main,shallow,0.094,-0.054,ridge,M1_products,hi=0.229,
+a,R_LOYO,main,shallow,0.275,0.137,ridge,M2_products+PS,hi=0.397,
+a,R_LOYO,main,shallow,0.331,0.179,ridge,M2_PS_only,hi=0.453,
+a,R_LOYO,S2_days,shallow,0.103,-0.207,ridge,M1_products,hi=0.322,
+a,R_LOYO,S2_days,shallow,0.28,0.074,ridge,M2_products+PS,hi=0.454,
+a,R_LOYO,S2_days,shallow,0.212,0.055,ridge,M3_products+PS+S2,hi=0.397,
+a,R_LOYO,irrigation_2024_25,shallow,-0.215,-0.373,rf,M2_products+PS,hi=-0.063,
+a,R_LOYO,irrigation_2024_25,shallow,-0.214,-0.372,rf,M2_products+PS+irrigation,hi=-0.058,
+a,inputs,main,,,,,M0_seasonality,Season Day,
+a,inputs,main,,,,,M1_products,Season Day+Products+Rain and ETo,
+a,inputs,main,,,,,M2_products+PS,Season Day+Products+Rain and ETo+PlanetScope,
+a,inputs,main,,,,,M2_PS_only,Season Day+PlanetScope,
+a,inputs,S2_days,,,,,M1_products,Season Day+Products+Rain and ETo,
+a,inputs,S2_days,,,,,M2_products+PS,Season Day+Products+Rain and ETo+PlanetScope,
+a,inputs,S2_days,,,,,M3_products+PS+S2,Season Day+Products+Rain and ETo+PlanetScope+Sentinel-2 SWIR,
+a,inputs,irrigation_2024_25,,,,,M2_products+PS,Season Day+Products+Rain and ETo+PlanetScope,
+a,inputs,irrigation_2024_25,,,,,M2_products+PS+irrigation,Season Day+Products+Rain and ETo+PlanetScope+Irrigation Log,
+b,dR_M2_minus_M1,,profile,0.196,0.149,ridge,,hi=0.248,LOYO
+b,dR_M2_minus_M1,,profile,0.051,0.024,ridge,,hi=0.08,LOPO
+b,dR_M2_minus_M1,,profile,0.362,0.242,rf,,hi=0.512,LOYO
+b,dR_M2_minus_M1,,profile,-0.033,-0.053,rf,,hi=-0.013,LOPO
+b,dR_M2_minus_M1,,shallow,0.178,0.08,ridge,,hi=0.293,LOYO
+b,dR_M2_minus_M1,,shallow,0.132,0.063,ridge,,hi=0.215,LOPO
+b,dR_M2_minus_M1,,shallow,0.107,-0.019,rf,,hi=0.232,LOYO
+b,dR_M2_minus_M1,,shallow,-0.025,-0.058,rf,,hi=0.009,LOPO
+legend,row_extent_mm,,,28.6,161.4,,,y = 5.7 mm,

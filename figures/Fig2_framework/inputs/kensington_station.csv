@@ -1,0 +1,2 @@
+station_name,station_id,network,latitude,longitude,source_1,source_2,retrieved_utc
+Kensington,S9CZBYUWUG,PEI Department of Agriculture (Campbell Cloud),46.44211,-63.6363,PEI Department of Agriculture public Campbell Cloud kiosk station list (api.campbellcloud.io organisation b45a186a stations endpoint),PEI Agronomy Tools map dashboard (agnagr.ca/pei/map-dashboard) station kensington-pei-department-of-agriculture,2026-12-12T09:35Z

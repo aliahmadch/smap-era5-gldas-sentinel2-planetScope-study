@@ -1,0 +1,6 @@
+check,result,detail
+change R profile M2 recomputed,PASS,0.644 vs 0.644 (n=183)
+2025 driest-plot accuracy recomputed,PASS,24/24 vs 1.0
+OPTRAM wet edge above dry edge (exp),PASS,
+"OPTRAM W mostly within [0,1]",PASS,"share 1.00, range -0.01..0.36"
+OPTRAM scores CI bracket R,PASS,

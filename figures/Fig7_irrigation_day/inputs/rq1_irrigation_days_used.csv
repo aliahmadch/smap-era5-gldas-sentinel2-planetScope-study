@@ -1,0 +1,53 @@
+target,plot,year,date,irrigation_mm,rain_3d
+shallow,AquaSpy,2024,2024-07-09,19.05,0.8
+shallow,AquaSpy,2024,2024-07-23,19.05,0.0
+shallow,AquaSpy,2024,2024-07-29,19.05,0.0
+shallow,AquaSpy,2024,2024-08-14,19.05,0.0
+shallow,AquaSpy,2024,2024-09-03,25.4,0.4
+shallow,AquaSpy,2024,2024-09-10,25.4,0.0
+shallow,AquaSpy,2025,2025-07-11,25.4,0.0
+shallow,AquaSpy,2025,2025-07-15,12.7,0.0
+shallow,AquaSpy,2025,2025-07-29,12.7,0.0
+shallow,AquaSpy,2025,2025-08-08,19.05,0.0
+shallow,AquaSpy,2025,2025-08-12,25.4,0.0
+shallow,AquaSpy,2025,2025-08-22,12.7,0.0
+shallow,AquaSpy,2025,2025-08-30,12.7,0.6000000000000001
+shallow,AquaSpy,2025,2025-09-04,12.7,0.0
+shallow,AquaSpy,2025,2025-09-10,19.05,0.0
+shallow,AquaSpy,2025,2025-09-12,12.7,0.0
+shallow,Water Schedule,2024,2024-07-09,19.05,0.8
+shallow,Water Schedule,2024,2024-07-23,12.7,0.0
+shallow,Water Schedule,2024,2024-08-14,25.4,0.0
+shallow,Water Schedule,2024,2024-09-03,25.4,0.4
+shallow,Water Schedule,2024,2024-09-10,25.4,0.0
+shallow,Water Schedule,2025,2025-07-11,25.4,0.0
+shallow,Water Schedule,2025,2025-08-08,25.4,0.0
+shallow,Water Schedule,2025,2025-08-22,25.4,0.0
+shallow,Water Schedule,2025,2025-09-05,25.4,0.0
+shallow,Water Schedule,2025,2025-09-12,25.4,0.0
+profile,AquaSpy,2024,2024-07-09,19.05,0.8
+profile,AquaSpy,2024,2024-07-23,19.05,0.0
+profile,AquaSpy,2024,2024-07-29,19.05,0.0
+profile,AquaSpy,2024,2024-08-14,19.05,0.0
+profile,AquaSpy,2024,2024-09-03,25.4,0.4
+profile,AquaSpy,2024,2024-09-10,25.4,0.0
+profile,AquaSpy,2025,2025-07-11,25.4,0.0
+profile,AquaSpy,2025,2025-07-15,12.7,0.0
+profile,AquaSpy,2025,2025-07-29,12.7,0.0
+profile,AquaSpy,2025,2025-08-08,19.05,0.0
+profile,AquaSpy,2025,2025-08-12,25.4,0.0
+profile,AquaSpy,2025,2025-08-22,12.7,0.0
+profile,AquaSpy,2025,2025-08-30,12.7,0.6000000000000001
+profile,AquaSpy,2025,2025-09-04,12.7,0.0
+profile,AquaSpy,2025,2025-09-10,19.05,0.0
+profile,AquaSpy,2025,2025-09-12,12.7,0.0
+profile,Water Schedule,2024,2024-07-09,19.05,0.8
+profile,Water Schedule,2024,2024-07-23,12.7,0.0
+profile,Water Schedule,2024,2024-08-14,25.4,0.0
+profile,Water Schedule,2024,2024-09-03,25.4,0.4
+profile,Water Schedule,2024,2024-09-10,25.4,0.0
+profile,Water Schedule,2025,2025-07-11,25.4,0.0
+profile,Water Schedule,2025,2025-08-08,25.4,0.0
+profile,Water Schedule,2025,2025-08-22,25.4,0.0
+profile,Water Schedule,2025,2025-09-05,25.4,0.0
+profile,Water Schedule,2025,2025-09-12,25.4,0.0

@@ -1,0 +1,8 @@
+check,result
+anomaly = field signal + plot departure (obs and pred),PASS
+departures sum to zero on every date,PASS
+obs and pred equal the stored predictions,PASS
+"profile ridge M1/M2: 73 complete dates and R of anomaly, field, departure recomputed",PASS
+field share of observed variance recomputed,PASS
+every CI contains its estimate,PASS
+per-season dates for profile M2 = 15/35/23,PASS

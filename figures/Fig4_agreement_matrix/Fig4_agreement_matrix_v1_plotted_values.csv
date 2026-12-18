@@ -1,0 +1,178 @@
+panel,product,depth,plot,season,view,metric,estimate,ci_lo,ci_hi,ci_width,n,tier,colour_bin_mid,colour,note,sd_ratio,sd_ratio_ci_lo,sd_ratio_ci_hi
+a,SMAP L4,10 cm,Dryland,2023,value,R,0.6697,0.4786,0.7782,0.2997,97.0,CI ≤ 0.3,0.65,#7e54a8,,,,
+a,SMAP L4,10 cm,Dryland,2023,change,R,0.597,0.4693,0.7119,0.2426,96.0,CI ≤ 0.3,0.55,#906cb4,,,,
+a,SMAP L4,10 cm,Water Schedule,2023,value,R,0.4521,0.2916,0.6461,0.3545,104.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,SMAP L4,10 cm,Water Schedule,2023,change,R,0.6068,0.4622,0.7245,0.2623,103.0,CI ≤ 0.3,0.65,#7e54a8,,,,
+a,SMAP L4,10 cm,AquaSpy,2023,value,R,0.3279,0.1916,0.6372,0.4456,97.0,CI 0.3-0.6,0.3,#cfc4dc,,,,
+a,SMAP L4,10 cm,AquaSpy,2023,change,R,0.6744,0.577,0.7546,0.1776,96.0,CI ≤ 0.3,0.65,#7e54a8,,,,
+a,SMAP L4,10 cm,Dryland,2024,value,R,0.7788,0.5713,0.8636,0.2923,105.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,SMAP L4,10 cm,Dryland,2024,change,R,0.6332,0.4531,0.7578,0.3047,104.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,SMAP L4,10 cm,Water Schedule,2024,value,R,0.7866,0.6024,0.8653,0.263,103.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,SMAP L4,10 cm,Water Schedule,2024,change,R,0.6183,0.3935,0.7622,0.3687,102.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,SMAP L4,10 cm,AquaSpy,2024,value,R,0.5989,0.2978,0.761,0.4632,105.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,SMAP L4,10 cm,AquaSpy,2024,change,R,0.4023,0.165,0.5859,0.4209,104.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,SMAP L4,10 cm,Dryland,2025,value,R,,,,,,,,,excluded sensor (hatched),,,
+a,SMAP L4,10 cm,Dryland,2025,change,R,,,,,,,,,excluded sensor (hatched),,,
+a,SMAP L4,10 cm,Water Schedule,2025,value,R,0.7587,0.4647,0.8478,0.3831,106.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,SMAP L4,10 cm,Water Schedule,2025,change,R,0.6062,0.3681,0.7603,0.3922,105.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,SMAP L4,10 cm,AquaSpy,2025,value,R,0.5283,0.2415,0.7152,0.4737,98.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,SMAP L4,10 cm,AquaSpy,2025,change,R,0.4062,0.2126,0.5594,0.3467,97.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,SMAP L4,10-60 cm,Dryland,2023,value,R,0.7762,0.4803,0.9132,0.4328,97.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,SMAP L4,10-60 cm,Dryland,2023,change,R,0.7353,0.613,0.8894,0.2764,96.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,SMAP L4,10-60 cm,Water Schedule,2023,value,R,0.4172,-0.0559,0.7465,0.8024,104.0,CI > 0.6,0.25,#ded9e3,,,,
+a,SMAP L4,10-60 cm,Water Schedule,2023,change,R,0.7626,0.6228,0.8565,0.2337,103.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,SMAP L4,10-60 cm,AquaSpy,2023,value,R,0.3677,-0.0885,0.7447,0.8332,97.0,CI > 0.6,0.25,#ded9e3,,,,
+a,SMAP L4,10-60 cm,AquaSpy,2023,change,R,0.8002,0.7064,0.8824,0.176,96.0,CI ≤ 0.3,0.85,#5a248f,,,,
+a,SMAP L4,10-60 cm,Dryland,2024,value,R,0.9416,0.8824,0.9728,0.0905,105.0,CI ≤ 0.3,0.95,#480c83,,,,
+a,SMAP L4,10-60 cm,Dryland,2024,change,R,0.7643,0.5378,0.8832,0.3454,104.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,SMAP L4,10-60 cm,Water Schedule,2024,value,R,0.8973,0.8177,0.94,0.1223,103.0,CI ≤ 0.3,0.85,#5a248f,,,,
+a,SMAP L4,10-60 cm,Water Schedule,2024,change,R,0.7368,0.4011,0.8587,0.4576,102.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,SMAP L4,10-60 cm,AquaSpy,2024,value,R,0.7137,0.4822,0.8468,0.3646,105.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,SMAP L4,10-60 cm,AquaSpy,2024,change,R,0.6595,0.1982,0.8124,0.6143,104.0,CI > 0.6,0.75,#c8bbd3,,,,
+a,SMAP L4,10-60 cm,Dryland,2025,value,R,0.7756,0.4639,0.9354,0.4715,77.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,SMAP L4,10-60 cm,Dryland,2025,change,R,0.5384,0.0517,0.8684,0.8168,72.0,CI > 0.6,0.75,#c8bbd3,,,,
+a,SMAP L4,10-60 cm,Water Schedule,2025,value,R,0.7942,0.4414,0.9053,0.4639,106.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,SMAP L4,10-60 cm,Water Schedule,2025,change,R,0.6264,0.3903,0.7775,0.3872,105.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,SMAP L4,10-60 cm,AquaSpy,2025,value,R,0.1394,-0.4401,0.5553,0.9954,98.0,CI > 0.6,0.25,#ded9e3,,,,
+a,SMAP L4,10-60 cm,AquaSpy,2025,change,R,0.3561,0.1703,0.5349,0.3646,97.0,CI 0.3-0.6,0.3,#cfc4dc,,,,
+a,ERA5-Land,10 cm,Dryland,2023,value,R,0.2851,0.0718,0.5521,0.4803,97.0,CI 0.3-0.6,0.3,#cfc4dc,,,,
+a,ERA5-Land,10 cm,Dryland,2023,change,R,0.6704,0.5329,0.7963,0.2634,96.0,CI ≤ 0.3,0.65,#7e54a8,,,,
+a,ERA5-Land,10 cm,Water Schedule,2023,value,R,0.7089,0.6021,0.8367,0.2346,104.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,ERA5-Land,10 cm,Water Schedule,2023,change,R,0.6669,0.5261,0.7985,0.2724,103.0,CI ≤ 0.3,0.65,#7e54a8,,,,
+a,ERA5-Land,10 cm,AquaSpy,2023,value,R,0.7583,0.6595,0.8832,0.2237,97.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,ERA5-Land,10 cm,AquaSpy,2023,change,R,0.7268,0.5956,0.8484,0.2527,96.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,ERA5-Land,10 cm,Dryland,2024,value,R,0.7685,0.601,0.8518,0.2508,105.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,ERA5-Land,10 cm,Dryland,2024,change,R,0.6459,0.3527,0.822,0.4693,104.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,ERA5-Land,10 cm,Water Schedule,2024,value,R,0.7172,0.5232,0.8098,0.2865,103.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,ERA5-Land,10 cm,Water Schedule,2024,change,R,0.5186,0.254,0.7181,0.4641,102.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,ERA5-Land,10 cm,AquaSpy,2024,value,R,0.5567,0.2581,0.7212,0.4631,105.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,ERA5-Land,10 cm,AquaSpy,2024,change,R,0.3891,0.1459,0.59,0.4441,104.0,CI 0.3-0.6,0.3,#cfc4dc,,,,
+a,ERA5-Land,10 cm,Dryland,2025,value,R,,,,,,,,,excluded sensor (hatched),,,
+a,ERA5-Land,10 cm,Dryland,2025,change,R,,,,,,,,,excluded sensor (hatched),,,
+a,ERA5-Land,10 cm,Water Schedule,2025,value,R,0.6307,0.428,0.7515,0.3234,106.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,ERA5-Land,10 cm,Water Schedule,2025,change,R,0.6585,0.4736,0.7877,0.3141,105.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,ERA5-Land,10 cm,AquaSpy,2025,value,R,0.5396,0.4123,0.6565,0.2443,98.0,CI ≤ 0.3,0.55,#906cb4,,,,
+a,ERA5-Land,10 cm,AquaSpy,2025,change,R,0.4375,0.2281,0.6292,0.4012,97.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,ERA5-Land,10-60 cm,Dryland,2023,value,R,0.1031,-0.3842,0.6975,1.0817,97.0,CI > 0.6,0.25,#ded9e3,,,,
+a,ERA5-Land,10-60 cm,Dryland,2023,change,R,0.6878,0.5564,0.8456,0.2891,96.0,CI ≤ 0.3,0.65,#7e54a8,,,,
+a,ERA5-Land,10-60 cm,Water Schedule,2023,value,R,0.486,0.2051,0.8352,0.6301,104.0,CI > 0.6,0.25,#ded9e3,,,,
+a,ERA5-Land,10-60 cm,Water Schedule,2023,change,R,0.765,0.642,0.8684,0.2264,103.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,ERA5-Land,10-60 cm,AquaSpy,2023,value,R,0.4532,0.1597,0.8081,0.6484,97.0,CI > 0.6,0.25,#ded9e3,,,,
+a,ERA5-Land,10-60 cm,AquaSpy,2023,change,R,0.7676,0.6574,0.8675,0.21,96.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,ERA5-Land,10-60 cm,Dryland,2024,value,R,0.8306,0.6648,0.9398,0.275,105.0,CI ≤ 0.3,0.85,#5a248f,,,,
+a,ERA5-Land,10-60 cm,Dryland,2024,change,R,0.7388,0.3677,0.8916,0.5238,104.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,ERA5-Land,10-60 cm,Water Schedule,2024,value,R,0.8495,0.701,0.9372,0.2363,103.0,CI ≤ 0.3,0.85,#5a248f,,,,
+a,ERA5-Land,10-60 cm,Water Schedule,2024,change,R,0.7126,0.2866,0.8741,0.5875,102.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,ERA5-Land,10-60 cm,AquaSpy,2024,value,R,0.7208,0.4808,0.8337,0.3529,105.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,ERA5-Land,10-60 cm,AquaSpy,2024,change,R,0.6713,0.2402,0.8223,0.5821,104.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,ERA5-Land,10-60 cm,Dryland,2025,value,R,0.7499,0.375,0.8953,0.5203,77.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,ERA5-Land,10-60 cm,Dryland,2025,change,R,0.4159,-0.0273,0.7831,0.8104,72.0,CI > 0.6,0.25,#ded9e3,,,,
+a,ERA5-Land,10-60 cm,Water Schedule,2025,value,R,0.7576,0.3323,0.8862,0.554,106.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,ERA5-Land,10-60 cm,Water Schedule,2025,change,R,0.6302,0.3816,0.7676,0.386,105.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,ERA5-Land,10-60 cm,AquaSpy,2025,value,R,0.0871,-0.4741,0.5243,0.9983,98.0,CI > 0.6,0.25,#ded9e3,,,,
+a,ERA5-Land,10-60 cm,AquaSpy,2025,change,R,0.3998,0.2832,0.5214,0.2383,97.0,CI ≤ 0.3,0.35,#b49bcd,,,,
+a,GLDAS-Noah,10 cm,Dryland,2023,value,R,0.1287,-0.1598,0.4561,0.6159,97.0,CI > 0.6,0.25,#ded9e3,,,,
+a,GLDAS-Noah,10 cm,Dryland,2023,change,R,0.3646,0.2211,0.5259,0.3048,96.0,CI 0.3-0.6,0.3,#cfc4dc,,,,
+a,GLDAS-Noah,10 cm,Water Schedule,2023,value,R,0.4766,0.2814,0.673,0.3916,104.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,GLDAS-Noah,10 cm,Water Schedule,2023,change,R,0.3554,0.1993,0.5025,0.3031,103.0,CI 0.3-0.6,0.3,#cfc4dc,,,,
+a,GLDAS-Noah,10 cm,AquaSpy,2023,value,R,0.5254,0.3369,0.742,0.4051,97.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,GLDAS-Noah,10 cm,AquaSpy,2023,change,R,0.4117,0.2838,0.5318,0.248,96.0,CI ≤ 0.3,0.45,#a283c1,,,,
+a,GLDAS-Noah,10 cm,Dryland,2024,value,R,0.7098,0.526,0.8133,0.2874,105.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,GLDAS-Noah,10 cm,Dryland,2024,change,R,0.2422,0.0928,0.361,0.2682,104.0,CI ≤ 0.3,0.25,#c6b3d9,,,,
+a,GLDAS-Noah,10 cm,Water Schedule,2024,value,R,0.7164,0.5533,0.8101,0.2568,103.0,CI ≤ 0.3,0.75,#6c3c9c,,,,
+a,GLDAS-Noah,10 cm,Water Schedule,2024,change,R,0.1619,0.055,0.2682,0.2132,102.0,CI ≤ 0.3,0.15,#d8cbe6,,,,
+a,GLDAS-Noah,10 cm,AquaSpy,2024,value,R,0.4625,0.2342,0.6521,0.4179,105.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,GLDAS-Noah,10 cm,AquaSpy,2024,change,R,0.0714,-0.0378,0.2036,0.2414,104.0,CI ≤ 0.3,0.05,#eae3f2,,,,
+a,GLDAS-Noah,10 cm,Dryland,2025,value,R,,,,,,,,,excluded sensor (hatched),,,
+a,GLDAS-Noah,10 cm,Dryland,2025,change,R,,,,,,,,,excluded sensor (hatched),,,
+a,GLDAS-Noah,10 cm,Water Schedule,2025,value,R,0.5666,0.1186,0.6976,0.579,106.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,GLDAS-Noah,10 cm,Water Schedule,2025,change,R,0.159,-0.0259,0.326,0.3519,105.0,CI 0.3-0.6,0.1,#e3dee9,,,,
+a,GLDAS-Noah,10 cm,AquaSpy,2025,value,R,0.3056,-0.2633,0.6417,0.905,98.0,CI > 0.6,0.25,#ded9e3,,,,
+a,GLDAS-Noah,10 cm,AquaSpy,2025,change,R,0.0119,-0.1396,0.2287,0.3684,97.0,CI 0.3-0.6,0.1,#e3dee9,,,,
+a,GLDAS-Noah,10-60 cm,Dryland,2023,value,R,0.0831,-0.2945,0.5047,0.7992,97.0,CI > 0.6,0.25,#ded9e3,,,,
+a,GLDAS-Noah,10-60 cm,Dryland,2023,change,R,0.4415,0.2971,0.6186,0.3215,96.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,GLDAS-Noah,10-60 cm,Water Schedule,2023,value,R,0.2524,-0.0339,0.6377,0.6715,104.0,CI > 0.6,0.25,#ded9e3,,,,
+a,GLDAS-Noah,10-60 cm,Water Schedule,2023,change,R,0.52,0.4087,0.6243,0.2156,103.0,CI ≤ 0.3,0.55,#906cb4,,,,
+a,GLDAS-Noah,10-60 cm,AquaSpy,2023,value,R,0.3436,0.0259,0.7176,0.6918,97.0,CI > 0.6,0.25,#ded9e3,,,,
+a,GLDAS-Noah,10-60 cm,AquaSpy,2023,change,R,0.5927,0.459,0.7043,0.2453,96.0,CI ≤ 0.3,0.55,#906cb4,,,,
+a,GLDAS-Noah,10-60 cm,Dryland,2024,value,R,0.9185,0.8366,0.9595,0.123,105.0,CI ≤ 0.3,0.95,#480c83,,,,
+a,GLDAS-Noah,10-60 cm,Dryland,2024,change,R,0.4828,0.3031,0.7221,0.4191,104.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,GLDAS-Noah,10-60 cm,Water Schedule,2024,value,R,0.8558,0.7244,0.9084,0.184,103.0,CI ≤ 0.3,0.85,#5a248f,,,,
+a,GLDAS-Noah,10-60 cm,Water Schedule,2024,change,R,0.4169,0.2108,0.6448,0.434,102.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,GLDAS-Noah,10-60 cm,AquaSpy,2024,value,R,0.6683,0.4342,0.806,0.3718,105.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,GLDAS-Noah,10-60 cm,AquaSpy,2024,change,R,0.3749,0.1971,0.5561,0.359,104.0,CI 0.3-0.6,0.3,#cfc4dc,,,,
+a,GLDAS-Noah,10-60 cm,Dryland,2025,value,R,0.7742,0.5131,0.9323,0.4192,77.0,CI 0.3-0.6,0.7,#a88fc1,,,,
+a,GLDAS-Noah,10-60 cm,Dryland,2025,change,R,0.3771,-0.2215,0.8171,1.0387,72.0,CI > 0.6,0.25,#ded9e3,,,,
+a,GLDAS-Noah,10-60 cm,Water Schedule,2025,value,R,0.8017,0.4906,0.9038,0.4131,106.0,CI 0.3-0.6,0.9,#9475b3,,,,
+a,GLDAS-Noah,10-60 cm,Water Schedule,2025,change,R,0.5174,0.2196,0.6956,0.476,105.0,CI 0.3-0.6,0.5,#bca9ce,,,,
+a,GLDAS-Noah,10-60 cm,AquaSpy,2025,value,R,0.1258,-0.4751,0.5315,1.0066,98.0,CI > 0.6,0.25,#ded9e3,,,,
+a,GLDAS-Noah,10-60 cm,AquaSpy,2025,change,R,0.2457,0.0695,0.3822,0.3127,97.0,CI 0.3-0.6,0.3,#cfc4dc,,,,
+b,SMAP L4,10 cm,,,value,pooled anomaly R (all plot-seasons),0.6053,0.4989,0.6775,,815.0,,,,,,,
+b,SMAP L4,10 cm,,,change,pooled change R (all plot-seasons),0.5563,0.4626,0.6341,,807.0,,,,,,,
+b,SMAP L4,10-60 cm,,,value,pooled anomaly R (all plot-seasons),0.6791,0.5959,0.7448,,892.0,,,,,,,
+b,SMAP L4,10-60 cm,,,change,pooled change R (all plot-seasons),0.6742,0.5605,0.7557,,879.0,,,,,,,
+b,ERA5-Land,10 cm,,,value,pooled anomaly R (all plot-seasons),0.5778,0.4836,0.6469,,815.0,,,,,,,
+b,ERA5-Land,10 cm,,,change,pooled change R (all plot-seasons),0.5564,0.4418,0.6586,,807.0,,,,,,,
+b,ERA5-Land,10-60 cm,,,value,pooled anomaly R (all plot-seasons),0.5625,0.4355,0.6704,,892.0,,,,,,,
+b,ERA5-Land,10-60 cm,,,change,pooled change R (all plot-seasons),0.6447,0.5065,0.7483,,879.0,,,,,,,
+b,GLDAS-Noah,10 cm,,,value,pooled anomaly R (all plot-seasons),0.49,0.3647,0.5846,,815.0,,,,,,,
+b,GLDAS-Noah,10 cm,,,change,pooled change R (all plot-seasons),0.2101,0.1382,0.2817,,807.0,,,,,,,
+b,GLDAS-Noah,10-60 cm,,,value,pooled anomaly R (all plot-seasons),0.5776,0.4721,0.6679,,892.0,,,,,,,
+b,GLDAS-Noah,10-60 cm,,,change,pooled change R (all plot-seasons),0.4226,0.3328,0.5193,,879.0,,,,,,,
+c,SMAP L4,10 cm,Dryland,2023,value,bias | SD_ratio,0.0914,0.084,0.0995,,97.0,,,,,4.269,3.645,6.127
+c,SMAP L4,10 cm,Dryland,2024,value,bias | SD_ratio,0.0449,0.0254,0.0644,,105.0,,,,,6.154,5.193,7.313
+c,SMAP L4,10 cm,Water Schedule,2023,value,bias | SD_ratio,0.091,0.0789,0.103,,104.0,,,,,8.059,6.398,9.936
+c,SMAP L4,10 cm,Water Schedule,2024,value,bias | SD_ratio,0.046,0.027,0.0646,,103.0,,,,,5.083,4.18,7.207
+c,SMAP L4,10 cm,Water Schedule,2025,value,bias | SD_ratio,-0.014,-0.0376,0.0132,,106.0,,,,,19.936,15.706,23.693
+c,SMAP L4,10 cm,AquaSpy,2023,value,bias | SD_ratio,0.0887,0.0772,0.1017,,97.0,,,,,7.757,6.076,9.792
+c,SMAP L4,10 cm,AquaSpy,2024,value,bias | SD_ratio,0.0379,0.0165,0.0599,,105.0,,,,,10.106,7.608,12.319
+c,SMAP L4,10 cm,AquaSpy,2025,value,bias | SD_ratio,-0.0245,-0.0492,0.0054,,98.0,,,,,13.582,9.767,17.276
+c,ERA5-Land,10 cm,Dryland,2023,value,bias | SD_ratio,0.1766,0.1679,0.1853,,97.0,,,,,4.276,3.633,6.532
+c,ERA5-Land,10 cm,Dryland,2024,value,bias | SD_ratio,0.1048,0.0829,0.1302,,105.0,,,,,7.717,6.82,9.416
+c,ERA5-Land,10 cm,Water Schedule,2023,value,bias | SD_ratio,0.1743,0.1686,0.1799,,104.0,,,,,7.866,7.086,9.05
+c,ERA5-Land,10 cm,Water Schedule,2024,value,bias | SD_ratio,0.1067,0.085,0.1313,,103.0,,,,,6.269,5.266,9.582
+c,ERA5-Land,10 cm,Water Schedule,2025,value,bias | SD_ratio,0.0702,0.0452,0.0956,,106.0,,,,,23.696,16.862,33.481
+c,ERA5-Land,10 cm,AquaSpy,2023,value,bias | SD_ratio,0.1739,0.168,0.18,,97.0,,,,,7.77,6.822,9.611
+c,ERA5-Land,10 cm,AquaSpy,2024,value,bias | SD_ratio,0.0978,0.0736,0.1255,,105.0,,,,,12.672,9.893,15.082
+c,ERA5-Land,10 cm,AquaSpy,2025,value,bias | SD_ratio,0.0571,0.0323,0.0842,,98.0,,,,,15.797,10.741,21.837
+c,GLDAS-Noah,10 cm,Dryland,2023,value,bias | SD_ratio,0.1047,0.0976,0.1116,,97.0,,,,,2.595,2.131,4.07
+c,GLDAS-Noah,10 cm,Dryland,2024,value,bias | SD_ratio,0.0324,0.0102,0.0547,,105.0,,,,,6.029,4.342,7.654
+c,GLDAS-Noah,10 cm,Water Schedule,2023,value,bias | SD_ratio,0.1016,0.0969,0.1062,,104.0,,,,,4.817,3.975,6.134
+c,GLDAS-Noah,10 cm,Water Schedule,2024,value,bias | SD_ratio,0.0341,0.0123,0.0552,,103.0,,,,,4.874,3.322,7.607
+c,GLDAS-Noah,10 cm,Water Schedule,2025,value,bias | SD_ratio,-0.0265,-0.0505,0.0002,,106.0,,,,,18.596,13.552,23.603
+c,GLDAS-Noah,10 cm,AquaSpy,2023,value,bias | SD_ratio,0.102,0.0975,0.1063,,97.0,,,,,4.716,3.774,6.244
+c,GLDAS-Noah,10 cm,AquaSpy,2024,value,bias | SD_ratio,0.0254,0.0013,0.0499,,105.0,,,,,9.9,6.249,12.693
+c,GLDAS-Noah,10 cm,AquaSpy,2025,value,bias | SD_ratio,-0.0396,-0.0635,-0.0105,,98.0,,,,,12.452,8.583,16.349
+d,SMAP L4,10-60 cm,Dryland,2023,value,bias | SD_ratio,0.115,0.1076,0.1228,,97.0,,,,,2.828,2.126,4.222
+d,SMAP L4,10-60 cm,Dryland,2024,value,bias | SD_ratio,0.0865,0.0667,0.106,,105.0,,,,,5.741,4.536,6.711
+d,SMAP L4,10-60 cm,Dryland,2025,value,bias | SD_ratio,0.0253,0.0119,0.0484,,77.0,,,,,10.602,4.934,13.909
+d,SMAP L4,10-60 cm,Water Schedule,2023,value,bias | SD_ratio,0.125,0.1149,0.135,,104.0,,,,,6.484,4.504,10.444
+d,SMAP L4,10-60 cm,Water Schedule,2024,value,bias | SD_ratio,0.0797,0.0589,0.1,,103.0,,,,,6.986,4.977,9.563
+d,SMAP L4,10-60 cm,Water Schedule,2025,value,bias | SD_ratio,0.0317,0.013,0.0532,,106.0,,,,,10.683,7.844,13.403
+d,SMAP L4,10-60 cm,AquaSpy,2023,value,bias | SD_ratio,0.1226,0.1132,0.1329,,97.0,,,,,7.199,4.761,11.6
+d,SMAP L4,10-60 cm,AquaSpy,2024,value,bias | SD_ratio,0.0812,0.0588,0.1033,,105.0,,,,,14.68,9.826,19.674
+d,SMAP L4,10-60 cm,AquaSpy,2025,value,bias | SD_ratio,0.0256,0.0038,0.0514,,98.0,,,,,20.657,12.072,27.733
+d,ERA5-Land,10-60 cm,Dryland,2023,value,bias | SD_ratio,0.1682,0.1584,0.1776,,97.0,,,,,2.858,2.039,4.378
+d,ERA5-Land,10-60 cm,Dryland,2024,value,bias | SD_ratio,0.0943,0.0801,0.1093,,105.0,,,,,4.433,3.221,5.629
+d,ERA5-Land,10-60 cm,Dryland,2025,value,bias | SD_ratio,0.0559,0.0429,0.0779,,77.0,,,,,10.016,5.8,13.906
+d,ERA5-Land,10-60 cm,Water Schedule,2023,value,bias | SD_ratio,0.1762,0.1693,0.1837,,104.0,,,,,6.025,4.41,9.581
+d,ERA5-Land,10-60 cm,Water Schedule,2024,value,bias | SD_ratio,0.0872,0.0725,0.1025,,103.0,,,,,5.397,4.089,6.829
+d,ERA5-Land,10-60 cm,Water Schedule,2025,value,bias | SD_ratio,0.0619,0.044,0.0818,,106.0,,,,,9.881,7.393,12.881
+d,ERA5-Land,10-60 cm,AquaSpy,2023,value,bias | SD_ratio,0.1758,0.1683,0.1837,,97.0,,,,,7.275,5.041,11.643
+d,ERA5-Land,10-60 cm,AquaSpy,2024,value,bias | SD_ratio,0.0889,0.0726,0.1061,,105.0,,,,,11.335,8.082,14.703
+d,ERA5-Land,10-60 cm,AquaSpy,2025,value,bias | SD_ratio,0.0555,0.0348,0.0789,,98.0,,,,,19.091,11.504,25.783
+d,GLDAS-Noah,10-60 cm,Dryland,2023,value,bias | SD_ratio,0.0884,0.0818,0.0946,,97.0,,,,,2.433,1.947,3.922
+d,GLDAS-Noah,10-60 cm,Dryland,2024,value,bias | SD_ratio,0.016,-0.0094,0.0418,,105.0,,,,,7.241,5.36,8.796
+d,GLDAS-Noah,10-60 cm,Dryland,2025,value,bias | SD_ratio,-0.0793,-0.1006,-0.0414,,77.0,,,,,16.817,4.842,21.809
+d,GLDAS-Noah,10-60 cm,Water Schedule,2023,value,bias | SD_ratio,0.0961,0.0914,0.1009,,104.0,,,,,5.18,4.085,8.595
+d,GLDAS-Noah,10-60 cm,Water Schedule,2024,value,bias | SD_ratio,0.0096,-0.0171,0.0357,,103.0,,,,,8.776,5.872,12.835
+d,GLDAS-Noah,10-60 cm,Water Schedule,2025,value,bias | SD_ratio,-0.0687,-0.098,-0.0337,,106.0,,,,,16.527,10.74,20.527
+d,GLDAS-Noah,10-60 cm,AquaSpy,2023,value,bias | SD_ratio,0.096,0.0914,0.1006,,97.0,,,,,6.194,4.578,10.683
+d,GLDAS-Noah,10-60 cm,AquaSpy,2024,value,bias | SD_ratio,0.0107,-0.0174,0.0395,,105.0,,,,,18.516,11.893,25.819
+d,GLDAS-Noah,10-60 cm,AquaSpy,2025,value,bias | SD_ratio,-0.0743,-0.1076,-0.0331,,98.0,,,,,32.056,16.247,43.153
+legend,,,,,,row_extent_mm,,53.5,184.4,,,,,,,,,
+legend,,,,,,row_extent_mm,,57.3,180.6,,,,,,,,,
+legend,,,,,,row_extent_mm,,79.5,158.3,,,,,,,,,
+legend,,,,,,row_extent_mm,,92.4,145.5,,,,,,,,,
+legend,,,,,,lowest_text_to_first_row_mm,8.5,,,,,,,,,,,
+legend,,,,,,R key tiers,,,,,,,,,"CI ≤ 0.3: bin 0.1, fade 0.0; CI 0.3-0.6: bin 0.2, fade 0.45; CI > 0.6: bin 0.5, fade 0.75",,,

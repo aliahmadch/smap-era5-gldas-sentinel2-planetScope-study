@@ -1,0 +1,13 @@
+check,result,info
+contributions add up to the prediction,PASS,max |diff| 3.9e-16
+profile: 240 rows equal stored predictions and observations,PASS,"n 240, max |diff| 0.0e+00"
+shallow: 214 rows equal stored predictions and observations,PASS,"n 214, max |diff| 0.0e+00"
+profile: full R equals stored,PASS,0.824 vs 0.824
+shallow: full R equals stored,PASS,0.275 vs 0.275
+loss = full R - refit R,PASS,
+drop-group CIs contain the estimate,PASS,
+agreement CIs contain the estimate,PASS,
+"73 complete dates (15/35/23), 219 plot-days",PASS,
+PlanetScope field contribution recomputed by pivot,PASS,
+whole-model field R equals Fig. 11 field R,PASS,2023 0.924/0.924; 2024 0.969/0.969; 2025 0.836/0.836; all 0.943/0.943
+same six groups as the stored permutation importance,PASS,

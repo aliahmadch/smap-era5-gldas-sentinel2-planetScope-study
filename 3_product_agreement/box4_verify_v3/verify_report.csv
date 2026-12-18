@@ -1,0 +1,9 @@
+check,result,detail
+plot-year value metrics match scipy recompute (51 groups x 6 metrics),PASS,max abs diff 3.55e-15; n mismatches 0
+plot-year change R matches recompute,PASS,max abs diff 1.24e-14
+pooled anomaly R by regime matches recompute,PASS,max abs diff 1.44e-15
+CI ordered (lo <= hi) for all rows,PASS,
+estimate inside its CI for >= 97 % of rows,PASS,1.000 of 2328 rows
+step-2 dR consistent with step-1 R,PASS,max abs diff 1.39e-16
+irrigation-day counts <= independent recount and total in 20-50,PASS,"used {('AquaSpy', 2024): 6, ('AquaSpy', 2025): 10, ('Water Schedule', 2024): 5, ('Water Schedule', 2025): 5}; recount {('AquaSpy', 2024): 6, ('AquaSpy', 2025): 10, ('Water Schedule', 2024): 5, ('Water Schedule', 2025): 5}"
+10 random shallow probe days match raw 15-min data,PASS,max abs diff 2.78e-17

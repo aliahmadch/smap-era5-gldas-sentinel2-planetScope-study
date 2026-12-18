@@ -1,0 +1,10 @@
+year,treatment,probe_days,complete_days,rain_days_ge1mm,rain_total_mm,irrigation_events_on_probe_days,irrigation_total_mm,eto_days,eto_total_mm,rises_unexplained,rises_no_rain_irr_unknown
+2023,AquaSpy,98,97,35,409.0,,,97,307.9,0,1
+2023,Dryland,98,97,35,409.0,0.0,0.0,97,307.9,0,0
+2023,Water Schedule,105,104,36,413.4,,,104,331.3,0,1
+2024,AquaSpy,105,105,29,372.0,10.0,203.2,105,370.5,0,0
+2024,Dryland,105,105,29,372.0,0.0,0.0,105,370.5,0,0
+2024,Water Schedule,103,103,29,372.0,9.0,184.2,103,366.4,0,0
+2025,AquaSpy,98,97,21,136.8,17.0,298.4,97,448.2,0,0
+2025,Dryland,78,74,15,131.2,0.0,0.0,77,326.7,0,0
+2025,Water Schedule,107,106,23,177.8,11.0,260.3,106,474.4,0,0

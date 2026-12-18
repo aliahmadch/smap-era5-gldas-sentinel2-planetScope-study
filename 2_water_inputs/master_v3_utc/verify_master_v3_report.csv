@@ -1,0 +1,8 @@
+check,result,detail
+"1,784 rows, unique keys",PASS,1784 rows
+every v3 row exists in v2,PASS,
+all product/rain/irrigation/ETo columns identical to v2,PASS,differing: []
+"all 1,784 probe values match openpyxl recompute from raw (no shift)",PASS,"max diff 1.4e-16, count mismatches 0"
+v3 - v2 probe difference small (< 0.003 m3/m3),PASS,"max 0.0024, RMS 0.00026"
+no unexplained 10 cm rises,PASS,
+readings >= 76 on every row,PASS,

@@ -1,0 +1,7 @@
+check,result,detail
+SMAP profile rainfed seasonal R recomputed,PASS,0.8326 vs 0.8326
+contrast arithmetic,PASS,36 groups
+2025 Dryland shallow excluded,PASS,
+CIs bracket R,PASS,
+block robustness covers all main rows,PASS,"{0.5: 978, 2.0: 978}"
+point estimates identical across block lengths,PASS,

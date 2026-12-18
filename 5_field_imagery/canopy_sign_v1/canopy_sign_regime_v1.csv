@@ -1,0 +1,10 @@
+season,plot,days,rain_mm,eto_mm,irrigation_mm,irrigation_log_status
+2023,AquaSpy,77,331.6,247.8,,no_log_2023
+2023,Dryland,77,331.6,247.8,0.0,not_irrigated
+2023,Water Schedule,77,331.6,247.8,,no_log_2023
+2024,AquaSpy,77,166.6,272.7,203.2,logged
+2024,Dryland,77,166.6,272.7,0.0,not_irrigated
+2024,Water Schedule,77,166.6,272.7,184.2,logged
+2025,AquaSpy,77,81.0,378.6,298.4,logged
+2025,Dryland,50,47.2,236.5,0.0,not_irrigated
+2025,Water Schedule,77,81.0,378.6,260.3,logged

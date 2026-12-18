@@ -1,0 +1,4 @@
+product,ee_collection,grid_crs,grid_column,grid_row,west_lon,south_lat,east_lon,north_lat,east_west_km_at_cell_center,north_south_km_at_cell_center,geodesic_cell_area_km2,all_three_sensors_same_cell,three_major_plots_combined_area_m2,cell_to_combined_plot_area_ratio
+ERA5-Land,ECMWF/ERA5_LAND/HOURLY,EPSG:4326,2963,436,-63.750000000000,46.350000000000,-63.650000000000,46.450000000000,7.690,11.116,85.267,yes,844.757,100937
+SMAP L4 (Earth Engine grid),NASA/SMAP/SPL4SMGP/008,EPSG:4326,1222,405,-63.711340206186,46.408935720985,-63.616177636796,46.504097213987,7.311,10.578,77.136,yes,844.757,91312
+GLDAS-Noah,NASA/GLDAS/V021/NOAH/G025/T3H,EPSG:4326,465,174,-63.750000000000,46.250000000000,-63.500000000000,46.500000000000,19.235,27.790,533.162,yes,844.757,631143

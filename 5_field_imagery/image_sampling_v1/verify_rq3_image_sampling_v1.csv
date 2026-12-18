@@ -1,0 +1,10 @@
+check,result
+89 used PlanetScope days = selected scenes,PASS
+used days equal the selected-scene dates,PASS
+25 in-season Sentinel-2 days from the extraction file,PASS
+sieve used = 17/37/35,PASS
+statuses partition every season day,PASS
+PlanetScope waits recomputed,PASS
+Sentinel-2 waits recomputed,PASS
+43 storms and 47 irrigations,PASS
+fair-weather medians and rain-day shares recomputed,PASS

@@ -1,0 +1,7 @@
+check,result,detail
+R recomputed from predictions,PASS,"52 rows, 0 mismatches"
+target = probe anomaly from master v3,PASS,max diff 9.97e-17
+2025 Dryland shallow excluded,PASS,
+no duplicated plot-days,PASS,0
+headline rows = 240 and 3 seasons,PASS,240 rows
+bootstrap CI brackets R,PASS,52 rows

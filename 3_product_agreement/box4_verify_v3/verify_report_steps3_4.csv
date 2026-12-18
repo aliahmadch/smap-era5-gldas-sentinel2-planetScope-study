@@ -1,0 +1,10 @@
+check,result,detail
+storms recomputed; absent storms have no eligible plot,PASS,"recount 44, in file 43, absent [('2025-07-31', '2025-08-01')]"
+25 random storm jumps match master,PASS,max diff 9.3e-17
+25 random drydown slopes match master,PASS,max diff 9.0e-17
+no drydown spell contains rain >= 1 mm,PASS,
+water balance recomputed (no lower limit),PASS,max diff 2.8e-14
+alarm base rate 0.25-0.31 for every main source,PASS,"{'probe': np.float64(0.296), 'SMAP_L4': np.float64(0.296), 'ERA5_Land': np.float64(0.296), 'GLDAS_Noah': np.float64(0.296), 'water_balance_rain_ETo': np.float64(0.296)}"
+47 x 2 irrigation-event hits recomputed,PASS,mismatches 0
+47 irrigation events per target,PASS,
+rainfed profile kappa (SMAP) recomputed,PASS,0.4512 vs 0.4512

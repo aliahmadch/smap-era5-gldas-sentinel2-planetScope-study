@@ -1,0 +1,9 @@
+season,group,n_days,n_plot_days,rain_day_share,z_median,z_q25,z_q75,range_covered
+2023,all_probe_days,104,298,0.3462,0.091,-0.61,0.765,1.0
+2023,planetscope_days,16,48,0.0625,-0.689,-1.406,0.509,0.894
+2024,all_probe_days,105,313,0.2762,-0.21,-0.788,0.695,1.0
+2024,planetscope_days,37,111,0.027,-0.348,-0.875,0.331,0.821
+2025,all_probe_days,106,281,0.217,-0.138,-0.737,0.47,1.0
+2025,planetscope_days,34,92,0.0588,-0.348,-0.844,0.343,0.968
+all,all_probe_days,315,892,0.2794,-0.064,-0.77,0.682,
+all,planetscope_days,87,251,0.046,-0.38,-0.928,0.364,

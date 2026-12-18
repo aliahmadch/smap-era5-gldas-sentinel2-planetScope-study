@@ -1,0 +1,203 @@
+panel,item,depth,n,value,lo,hi,source,value2,note,treatment,date
+a,OPTRAM exponential,10 cm,70.0,0.316,0.159,0.495,optram_scores_v1,,,,
+a,OPTRAM exponential,Root Zone,81.0,0.173,-0.045,0.369,optram_scores_v1,,,,
+a,M1 ridge,10 cm,70.0,0.103,-0.207,0.322,rq3_model_scores_v1,,,,
+a,M1 random forest,10 cm,70.0,0.364,0.044,0.572,rq3_model_scores_v1,,,,
+a,M1 ridge,Root Zone,81.0,0.037,-0.312,0.306,rq3_model_scores_v1,,,,
+a,M1 random forest,Root Zone,81.0,0.331,0.055,0.483,rq3_model_scores_v1,,,,
+a,M2 ridge,10 cm,70.0,0.28,0.075,0.449,optram_scores_v1,,,,
+a,M2 random forest,10 cm,70.0,0.386,0.186,0.533,rq3_model_scores_v1,,,,
+a,M2 ridge,Root Zone,81.0,0.693,0.586,0.791,optram_scores_v1,,,,
+a,M2 random forest,Root Zone,81.0,0.555,0.378,0.689,rq3_model_scores_v1,,,,
+a,M3 ridge,10 cm,70.0,0.212,0.055,0.397,rq3_model_scores_v1,,,,
+a,M3 random forest,10 cm,70.0,0.329,0.142,0.476,rq3_model_scores_v1,,,,
+a,M3 ridge,Root Zone,81.0,0.679,0.564,0.776,rq3_model_scores_v1,,,,
+a,M3 random forest,Root Zone,81.0,0.594,0.445,0.717,rq3_model_scores_v1,,,,
+b,gain M2 - OPTRAM exp,10 cm,70.0,-0.037,-0.321,0.204,optram_scores_v1,,,,
+b,gain M2 - OPTRAM linear,10 cm,70.0,0.045,-0.159,0.2,optram_scores_v1,,,,
+b,gain M2 - OPTRAM exp,Root Zone,81.0,0.52,0.317,0.748,optram_scores_v1,,,,
+b,gain M2 - OPTRAM linear,Root Zone,81.0,0.534,0.302,0.805,optram_scores_v1,,,,
+c,edge dry_exp,,,0.20358816976945585,,,,3.047889769828613,STR = i*exp(s*NDVI),,
+c,edge wet_exp,,,2.8633467841371854,,,,1.4725649933157587,STR = i*exp(s*NDVI),,
+c,edge dry_linear,,,-0.3433541795581267,,,,2.9646806925818194,STR = i + s*NDVI,,
+c,edge wet_linear,,,2.008467514034981,,,,8.579277056422624,STR = i + s*NDVI,,
+c,pixel band,,17122.0,0.105,0.2401271857114663,5.89319800869084,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,31687.0,0.115,0.2530160642570281,4.494174000304433,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,43489.0,0.125,0.2663210931673036,4.064895135406219,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,61450.0,0.135,0.2797503232826787,3.19609929693962,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,70869.0,0.145,0.3027328345446772,3.17597633744856,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,76115.0,0.155,0.3210799912625601,3.1793161449752887,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,77820.0,0.165,0.3353243339253995,3.3786716175752227,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,77992.0,0.175,0.3551161597821153,3.536086738351254,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,71437.0,0.185,0.3620298307797849,3.670955170821792,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,65004.0,0.195,0.3710177903486492,3.637501420714941,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,59182.0,0.205,0.3773501162250116,3.704912790697674,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,53851.0,0.215,0.3878381316098707,3.687870296570899,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,48769.0,0.225,0.4021136298592893,3.884146936020705,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,46012.0,0.235,0.417396960523129,3.910023060172471,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,44019.0,0.245,0.4360955529686757,3.850564491362764,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,41856.0,0.255,0.4542200803212852,3.7852122510105657,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,40294.0,0.265,0.4668525400050801,3.943467906066537,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,39400.0,0.275,0.4923520020800831,4.059969791033431,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,38842.0,0.285,0.510253963011889,3.9482096474045054,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,38223.0,0.295,0.5295322078068607,3.937696465542516,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,38152.0,0.305,0.5494435774801859,4.107544566820031,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,37260.0,0.315,0.5665435126143609,4.312911256419479,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,36388.0,0.325,0.5856040692762602,4.234921991701245,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,36096.0,0.335,0.6010699885942401,4.41140686695279,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,35658.0,0.345,0.6179286653920731,4.427783473859848,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,35279.0,0.355,0.6411853729183257,4.682717280708816,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,34679.0,0.365,0.6502314814814815,4.566727920881453,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,34525.0,0.375,0.6761715792524097,4.777544954128441,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,34806.0,0.385,0.6913004735716469,4.558029162072767,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,34488.0,0.395,0.715093083618278,4.960314674177608,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,34651.0,0.405,0.7293302357549126,4.873780772562716,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,34947.0,0.415,0.74728472723779,5.094568765133172,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,34628.0,0.425,0.7652139895713765,5.074201796848636,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,34857.0,0.435,0.7785990881255909,5.494008486788383,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,35203.0,0.445,0.8021598052162431,5.440935920310075,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,35333.0,0.455,0.8203773208681219,5.316201315247923,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,35207.0,0.465,0.8366687098953056,5.616431660349976,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,35625.0,0.475,0.8631728100309172,5.923352341597797,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,35887.0,0.485,0.8866971020041584,5.943607624454576,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,36111.0,0.495,0.9141075417946608,6.375122345330541,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,37046.0,0.505,0.9369644192736424,6.376193906020558,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,37448.0,0.515,0.972360062431142,6.354794216691069,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,38776.0,0.525,0.99644739292365,6.585970090634441,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,39660.0,0.535,1.0357350123853046,6.94299240506329,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,40585.0,0.545,1.0482633103183738,7.242783197822091,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,41401.0,0.555,1.0911648860958367,7.018520447284345,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,42857.0,0.5650000000000001,1.1242503198720513,7.461353204047217,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,43059.0,0.575,1.160189812550937,7.433111344537815,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,44299.0,0.585,1.194362091095057,7.3360232348024175,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,44712.0,0.595,1.2435443056985451,7.389574066898001,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,45418.0,0.605,1.274694645941278,7.875158027815156,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,46041.0,0.615,1.315591231734356,7.785117425569176,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,46703.0,0.625,1.3613250225022504,7.877495816911148,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,47332.0,0.635,1.3926050228310505,7.790952788737648,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,48102.0,0.645,1.4351467411545624,8.168117824497259,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,49063.0,0.655,1.493565432393693,7.930904504037613,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,50018.0,0.665,1.520076389560174,8.198713955859155,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,50811.0,0.675,1.5633914574101426,8.235253130755064,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,51224.0,0.685,1.6169233635448137,8.248296253283941,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,52406.0,0.695,1.6452717524197658,8.388253996589981,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,53686.0,0.705,1.691056798131811,8.168117824497259,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,54955.0,0.715,1.765917717797969,8.550059523809525,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,55884.0,0.725,1.8249388275700835,8.286259259259259,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,57174.0,0.735,1.8838993915907576,8.218376470588236,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,58110.0,0.745,1.9383271379703533,8.388425246263365,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,58327.0,0.755,2.002852858809802,8.372544392523364,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,59393.0,0.765,2.061913073257892,8.460462264150943,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,60396.0,0.775,2.139853975535168,8.407513039399625,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,60864.0,0.785,2.201198626716604,8.389995880149812,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,61262.0,0.795,2.28435179634381,8.568184732824427,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,60912.0,0.805,2.365706394944735,8.659861368015413,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,62236.0,0.8150000000000001,2.45014723160027,8.772238693957116,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,63397.0,0.825,2.520775862068965,8.94583492063492,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,64868.0,0.835,2.6059597264932703,9.105445161290325,,,NDVI bin centre; STR 1st-99th percentile,,
+c,pixel band,,66060.0,0.845,2.7077101892285302,9.207849389002035,,,NDVI bin centre; STR 1st-99th percentile,,
+c,plot-day,,,0.45861,,,,1.46904,root-zone anomaly 0.182 % VWC,AquaSpy,2023-06-23
+c,plot-day,,,0.18221,,,,1.57062,root-zone anomaly -0.042 % VWC,AquaSpy,2023-07-13
+c,plot-day,,,0.68189,,,,2.33644,root-zone anomaly -0.327 % VWC,AquaSpy,2023-08-01
+c,plot-day,,,0.68189,,,,2.33644,root-zone anomaly -0.288 % VWC,AquaSpy,2023-08-02
+c,plot-day,,,0.15981,,,,0.51834,root-zone anomaly -0.002 % VWC,AquaSpy,2024-06-16
+c,plot-day,,,0.15981,,,,0.51834,root-zone anomaly 0.004 % VWC,AquaSpy,2024-06-17
+c,plot-day,,,0.77994,,,,2.8717,root-zone anomaly -0.316 % VWC,AquaSpy,2024-08-24
+c,plot-day,,,0.77994,,,,2.8717,root-zone anomaly -0.391 % VWC,AquaSpy,2024-08-25
+c,plot-day,,,0.77994,,,,2.8717,root-zone anomaly -0.460 % VWC,AquaSpy,2024-08-26
+c,plot-day,,,0.7848,,,,3.01368,root-zone anomaly -0.244 % VWC,AquaSpy,2024-08-30
+c,plot-day,,,0.7848,,,,3.01368,root-zone anomaly -0.262 % VWC,AquaSpy,2024-08-31
+c,plot-day,,,0.58136,,,,2.3162,root-zone anomaly -0.134 % VWC,AquaSpy,2024-09-09
+c,plot-day,,,0.58136,,,,2.3162,root-zone anomaly 0.118 % VWC,AquaSpy,2024-09-10
+c,plot-day,,,0.40242,,,,1.17757,root-zone anomaly -0.141 % VWC,AquaSpy,2025-07-14
+c,plot-day,,,0.41402,,,,0.94313,root-zone anomaly -0.229 % VWC,AquaSpy,2025-07-17
+c,plot-day,,,0.5695,,,,1.83716,root-zone anomaly -0.018 % VWC,AquaSpy,2025-07-26
+c,plot-day,,,0.59516,,,,1.61742,root-zone anomaly 0.099 % VWC,AquaSpy,2025-08-03
+c,plot-day,,,0.54715,,,,1.34661,root-zone anomaly -0.145 % VWC,AquaSpy,2025-08-06
+c,plot-day,,,0.53763,,,,1.41074,root-zone anomaly -0.134 % VWC,AquaSpy,2025-08-09
+c,plot-day,,,0.53763,,,,1.41074,root-zone anomaly -0.180 % VWC,AquaSpy,2025-08-10
+c,plot-day,,,0.53763,,,,1.41074,root-zone anomaly -0.274 % VWC,AquaSpy,2025-08-11
+c,plot-day,,,0.50341,,,,1.41477,root-zone anomaly -0.157 % VWC,AquaSpy,2025-08-16
+c,plot-day,,,0.43122,,,,1.04727,root-zone anomaly 0.072 % VWC,AquaSpy,2025-08-21
+c,plot-day,,,0.40294,,,,1.37586,root-zone anomaly 0.028 % VWC,AquaSpy,2025-08-22
+c,plot-day,,,0.35007,,,,0.96554,root-zone anomaly -0.060 % VWC,AquaSpy,2025-09-04
+c,plot-day,,,0.32885,,,,0.98282,root-zone anomaly -0.050 % VWC,AquaSpy,2025-09-10
+c,plot-day,,,0.18653,,,,0.9976,root-zone anomaly 0.189 % VWC,AquaSpy,2025-09-28
+c,plot-day,,,0.16182,,,,0.77885,root-zone anomaly 0.180 % VWC,AquaSpy,2025-10-03
+c,plot-day,,,0.52747,,,,1.76392,root-zone anomaly 0.734 % VWC,Dryland,2023-06-23
+c,plot-day,,,0.24074,,,,1.68788,root-zone anomaly 0.301 % VWC,Dryland,2023-07-13
+c,plot-day,,,0.73969,,,,2.55652,root-zone anomaly -0.714 % VWC,Dryland,2023-08-01
+c,plot-day,,,0.73969,,,,2.55652,root-zone anomaly -0.824 % VWC,Dryland,2023-08-02
+c,plot-day,,,0.16558,,,,0.4955,root-zone anomaly 0.480 % VWC,Dryland,2024-06-16
+c,plot-day,,,0.16558,,,,0.4955,root-zone anomaly 0.452 % VWC,Dryland,2024-06-17
+c,plot-day,,,0.80289,,,,3.16072,root-zone anomaly -0.677 % VWC,Dryland,2024-08-24
+c,plot-day,,,0.80289,,,,3.16072,root-zone anomaly -0.687 % VWC,Dryland,2024-08-25
+c,plot-day,,,0.80289,,,,3.16072,root-zone anomaly -0.698 % VWC,Dryland,2024-08-26
+c,plot-day,,,0.80849,,,,3.34637,root-zone anomaly -0.686 % VWC,Dryland,2024-08-30
+c,plot-day,,,0.80849,,,,3.34637,root-zone anomaly -0.681 % VWC,Dryland,2024-08-31
+c,plot-day,,,0.61047,,,,2.35704,root-zone anomaly -0.456 % VWC,Dryland,2024-09-09
+c,plot-day,,,0.61047,,,,2.35704,root-zone anomaly -0.455 % VWC,Dryland,2024-09-10
+c,plot-day,,,0.31904,,,,0.79725,root-zone anomaly 0.240 % VWC,Dryland,2025-07-14
+c,plot-day,,,0.30289,,,,0.59915,root-zone anomaly 0.189 % VWC,Dryland,2025-07-17
+c,plot-day,,,0.45724,,,,1.00781,root-zone anomaly 0.251 % VWC,Dryland,2025-07-26
+c,plot-day,,,0.48964,,,,0.9103,root-zone anomaly -0.034 % VWC,Dryland,2025-08-06
+c,plot-day,,,0.48053,,,,1.0639,root-zone anomaly -0.131 % VWC,Dryland,2025-08-16
+c,plot-day,,,0.4456,,,,0.94091,root-zone anomaly -0.155 % VWC,Dryland,2025-08-21
+c,plot-day,,,0.4209,,,,1.18338,root-zone anomaly -0.160 % VWC,Dryland,2025-08-22
+c,plot-day,,,0.34156,,,,0.85865,root-zone anomaly -0.174 % VWC,Dryland,2025-09-04
+c,plot-day,,,0.22348,,,,0.58796,root-zone anomaly -0.205 % VWC,Dryland,2025-09-10
+c,plot-day,,,0.17607,,,,0.81907,root-zone anomaly 0.017 % VWC,Dryland,2025-09-28
+c,plot-day,,,0.14758,,,,0.61429,root-zone anomaly -0.009 % VWC,Dryland,2025-10-03
+c,plot-day,,,0.52911,,,,1.95972,root-zone anomaly 0.152 % VWC,Water Schedule,2023-06-23
+c,plot-day,,,0.46661,,,,2.16415,root-zone anomaly -0.109 % VWC,Water Schedule,2023-07-13
+c,plot-day,,,0.77759,,,,2.80794,root-zone anomaly -0.377 % VWC,Water Schedule,2023-08-01
+c,plot-day,,,0.77759,,,,2.80794,root-zone anomaly -0.356 % VWC,Water Schedule,2023-08-02
+c,plot-day,,,0.18582,,,,0.68829,root-zone anomaly 0.123 % VWC,Water Schedule,2024-06-16
+c,plot-day,,,0.18582,,,,0.68829,root-zone anomaly 0.075 % VWC,Water Schedule,2024-06-17
+c,plot-day,,,0.65894,,,,1.55892,root-zone anomaly -0.246 % VWC,Water Schedule,2024-07-31
+c,plot-day,,,0.74902,,,,2.19095,root-zone anomaly -0.537 % VWC,Water Schedule,2024-08-24
+c,plot-day,,,0.74902,,,,2.19095,root-zone anomaly -0.565 % VWC,Water Schedule,2024-08-25
+c,plot-day,,,0.74902,,,,2.19095,root-zone anomaly -0.585 % VWC,Water Schedule,2024-08-26
+c,plot-day,,,0.76783,,,,2.29239,root-zone anomaly -0.570 % VWC,Water Schedule,2024-08-30
+c,plot-day,,,0.76783,,,,2.29239,root-zone anomaly -0.577 % VWC,Water Schedule,2024-08-31
+c,plot-day,,,0.58013,,,,2.14524,root-zone anomaly -0.280 % VWC,Water Schedule,2024-09-09
+c,plot-day,,,0.58013,,,,2.14524,root-zone anomaly -0.237 % VWC,Water Schedule,2024-09-10
+c,plot-day,,,0.42037,,,,1.72275,root-zone anomaly 0.227 % VWC,Water Schedule,2025-07-14
+c,plot-day,,,0.41275,,,,0.88212,root-zone anomaly -0.100 % VWC,Water Schedule,2025-07-17
+c,plot-day,,,0.60097,,,,2.05798,root-zone anomaly 0.311 % VWC,Water Schedule,2025-07-26
+c,plot-day,,,0.61537,,,,1.68781,root-zone anomaly 0.112 % VWC,Water Schedule,2025-08-03
+c,plot-day,,,0.56282,,,,1.20393,root-zone anomaly -0.067 % VWC,Water Schedule,2025-08-06
+c,plot-day,,,0.55409,,,,1.35097,root-zone anomaly -0.029 % VWC,Water Schedule,2025-08-09
+c,plot-day,,,0.55409,,,,1.35097,root-zone anomaly -0.073 % VWC,Water Schedule,2025-08-10
+c,plot-day,,,0.55409,,,,1.35097,root-zone anomaly -0.150 % VWC,Water Schedule,2025-08-11
+c,plot-day,,,0.5936,,,,2.14747,root-zone anomaly -0.324 % VWC,Water Schedule,2025-08-16
+c,plot-day,,,0.49024,,,,1.09843,root-zone anomaly -0.348 % VWC,Water Schedule,2025-08-21
+c,plot-day,,,0.58191,,,,2.62988,root-zone anomaly -0.326 % VWC,Water Schedule,2025-08-22
+c,plot-day,,,0.43331,,,,0.96969,root-zone anomaly -0.388 % VWC,Water Schedule,2025-09-04
+c,plot-day,,,0.44438,,,,1.35089,root-zone anomaly -0.245 % VWC,Water Schedule,2025-09-10
+c,plot-day,,,0.24105,,,,1.00749,root-zone anomaly 0.104 % VWC,Water Schedule,2025-09-28
+c,plot-day,,,0.211,,,,0.82841,root-zone anomaly 0.102 % VWC,Water Schedule,2025-10-03
+d,OPTRAM uses Sentinel-2 SWIR,,,1.0,,,,,,,
+d,OPTRAM uses PlanetScope,,,0.0,,,,,,,
+d,OPTRAM uses Products,,,0.0,,,,,,,
+d,OPTRAM uses Rain and ETo,,,0.0,,,,,,,
+d,OPTRAM uses Probe Training,,,0.0,,,,,,,
+d,M1 uses Sentinel-2 SWIR,,,0.0,,,,,,,
+d,M1 uses PlanetScope,,,0.0,,,,,,,
+d,M1 uses Products,,,1.0,,,,,,,
+d,M1 uses Rain and ETo,,,1.0,,,,,,,
+d,M1 uses Probe Training,,,1.0,,,,,,,
+d,M2 uses Sentinel-2 SWIR,,,0.0,,,,,,,
+d,M2 uses PlanetScope,,,1.0,,,,,,,
+d,M2 uses Products,,,1.0,,,,,,,
+d,M2 uses Rain and ETo,,,1.0,,,,,,,
+d,M2 uses Probe Training,,,1.0,,,,,,,
+d,M3 uses Sentinel-2 SWIR,,,1.0,,,,,,,
+d,M3 uses PlanetScope,,,1.0,,,,,,,
+d,M3 uses Products,,,1.0,,,,,,,
+d,M3 uses Rain and ETo,,,1.0,,,,,,,
+d,M3 uses Probe Training,,,1.0,,,,,,,
+d,image days Clear Sentinel-2,,317.0,25.0,,,,,"in-season days 2023-2025, image_day_status_v1",,
+d,image days PlanetScope Used,,317.0,89.0,,,,,"in-season days 2023-2025, image_day_status_v1",,
+legend,row_extent_mm,,,14.4,,,,175.6,y = 13.7 mm,,
+legend,row_extent_mm,,,25.8,,,,164.2,y = 8.1 mm,,

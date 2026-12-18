@@ -1,0 +1,636 @@
+panel,plot,season,depth,component,date,probe_z,smap_z,metric,estimate,ci_lo,ci_hi,n,note,product,window_days
+a,Dryland,2025,10-60 cm,seasonal,2025-06-29,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-06-30,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-01,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-02,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-03,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-04,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-05,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-06,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-07,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-08,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-09,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-10,1.308,1.9361,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-11,1.5027,1.8813,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-12,1.614,1.8251,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-13,1.614,1.8251,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-14,1.6526,1.8163,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-15,1.7063,1.8085,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-16,1.7035,1.7941,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-17,1.6718,1.7709,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-18,1.6196,1.7039,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-19,1.5837,1.661,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-20,1.5924,1.6272,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-21,1.6144,1.5883,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-22,1.6583,1.5613,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-23,1.7172,1.5392,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-24,1.7958,1.5297,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-25,1.9069,1.527,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-26,1.5578,1.467,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-27,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-28,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-29,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-30,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-07-31,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-01,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-02,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-03,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-04,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-05,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-06,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-07,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-08,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-09,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-10,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-11,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-12,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-13,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-14,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-15,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-16,-0.5492,-0.1837,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-17,-0.5613,-0.2075,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-18,-0.5681,-0.2342,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-19,-0.5709,-0.2522,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-20,-0.5757,-0.2533,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-21,-0.581,-0.2583,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-22,-0.5894,-0.2671,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-23,-0.5968,-0.2785,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-24,-0.6116,-0.2901,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-25,-0.6296,-0.2984,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-26,-0.6606,-0.3347,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-27,-0.6703,-0.3679,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-28,-0.6756,-0.401,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-29,-0.6817,-0.4336,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-30,-0.6834,-0.4652,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-08-31,-0.6826,-0.4908,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-01,-0.6865,-0.5054,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-02,-0.6991,-0.5184,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-03,-0.7145,-0.5377,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-04,-0.7264,-0.5708,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-05,-0.7431,-0.6029,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-06,-0.7583,-0.6324,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-07,-0.7693,-0.6592,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-08,-0.7769,-0.6836,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-09,-0.7831,-0.7091,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-10,-0.7904,-0.7333,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-11,-0.7977,-0.7557,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-12,-0.8081,-0.7752,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-13,-0.8307,-0.7924,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-14,-0.857,-0.8093,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-15,-0.8795,-0.83,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-16,-0.8975,-0.8578,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-17,-0.9081,-0.8831,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-18,-0.9228,-0.9066,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-19,-0.8608,-0.8885,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-20,-0.7751,-0.8547,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-21,-0.7033,-0.825,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-22,-0.6345,-0.7969,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-23,-0.569,-0.7768,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-24,-0.5081,-0.7524,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-25,-0.4493,-0.7242,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-26,-0.3927,-0.6963,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-27,-0.3264,-0.6703,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-28,-0.2506,-0.6437,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-29,-0.1634,-0.6156,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-09-30,-0.0696,-0.5875,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-10-01,0.0488,-0.5529,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-10-02,0.2867,-0.4852,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-10-03,0.4879,-0.4209,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-10-04,0.6022,-0.3989,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-10-05,0.6947,-0.3929,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-10-06,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-10-07,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-10-08,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-10-09,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-10-10,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-10-11,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,2025-10-12,,,,,,,,,,
+a,Dryland,2025,10-60 cm,seasonal,,,,R (printed),0.9433,0.3189,0.9892,68.0,,,
+a,Dryland,2025,10-60 cm,event,2025-06-29,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-06-30,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-01,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-02,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-03,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-04,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-05,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-06,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-07,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-08,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-09,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-10,1.5176,2.0475,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-11,0.5557,1.8727,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-12,-0.2849,1.7008,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-13,-0.6518,1.6534,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-14,-1.2598,0.3978,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-15,-1.5563,-0.1995,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-16,-1.7053,-1.1027,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-17,-1.8889,-1.4193,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-18,3.8029,-1.6787,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-19,2.7477,-2.1865,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-20,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-21,1.1806,0.8411,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-22,1.7313,0.9859,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-23,-0.0348,0.4757,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-24,-1.2989,-0.4182,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-25,-1.9136,-1.2813,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-26,-0.8825,0.6982,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-27,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-28,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-29,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-30,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-07-31,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-01,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-02,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-03,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-04,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-05,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-06,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-07,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-08,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-09,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-10,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-11,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-12,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-13,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-14,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-15,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-16,0.2105,-0.4047,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-17,0.2214,-0.7576,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-18,0.7699,1.6979,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-19,0.1161,1.0897,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-20,-0.0022,0.7828,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-21,0.0242,0.4251,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-22,-0.0195,0.0776,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-23,-0.124,-0.265,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-24,-0.0351,-0.7153,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-25,0.0865,-1.1488,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-26,0.2445,-0.6486,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-27,0.1934,0.6122,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-28,0.1651,0.4824,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-29,0.0434,0.2939,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-30,0.0424,0.133,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-08-31,-0.0215,0.4368,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-01,-0.1502,0.3298,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-02,-0.0906,0.0576,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-03,0.1087,-0.2442,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-04,0.1825,-0.3478,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-05,0.2055,-0.4824,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-06,0.3525,-0.606,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-07,0.352,-0.2852,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-08,0.2381,0.3818,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-09,-0.0057,0.209,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-10,-0.0148,0.0411,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-11,0.06,-0.0708,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-12,-0.1367,-0.1934,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-13,-0.1609,-0.2413,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-14,0.0651,-0.2261,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-15,0.1923,0.2647,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-16,0.1535,0.1379,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-17,0.1637,0.0734,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-18,0.3659,-0.0367,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-19,0.1259,-0.1906,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-20,-0.5853,-0.5232,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-21,-0.8087,-0.9863,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-22,-0.8672,-1.3741,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-23,-0.9947,-1.6644,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-24,-1.124,-1.9088,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-25,-1.4648,-2.2313,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-26,1.4163,1.2685,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-27,1.9375,2.3368,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-28,1.1199,1.6274,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-29,0.9374,1.2121,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-09-30,0.637,0.635,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-10-01,0.0704,0.5196,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-10-02,-0.6446,0.232,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-10-03,-1.0825,-0.4636,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-10-04,-1.0812,-0.8132,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-10-05,-1.4464,-0.9155,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-10-06,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-10-07,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-10-08,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-10-09,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-10-10,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-10-11,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,2025-10-12,,,,,,,,,,
+a,Dryland,2025,10-60 cm,event,,,,R (printed),0.3297,-0.1075,0.8332,67.0,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-06-29,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-06-30,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-01,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-02,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-03,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-04,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-05,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-06,1.9507,2.192,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-07,1.4367,2.127,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-08,0.8293,2.0467,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-09,0.2924,1.9602,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-10,-0.1809,1.8823,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-11,-0.481,1.8074,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-12,-0.5718,1.7294,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-13,-0.7184,1.6451,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-14,-0.8132,1.5937,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-15,-0.8108,1.5401,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-16,-0.8419,1.484,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-17,-0.9206,1.4195,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-18,-0.9306,1.3596,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-19,-0.7897,1.3213,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-20,-0.8485,1.2779,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-21,-0.9282,1.2258,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-22,-0.9291,1.1752,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-23,-0.9136,1.1259,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-24,-0.8799,1.0952,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-25,-0.6905,1.0693,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-26,-0.3345,1.0386,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-27,-0.1634,1.0096,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-28,-0.0828,0.9776,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-29,-0.0901,0.9125,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-30,-0.2544,0.8417,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-07-31,-0.4416,0.7703,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-01,-0.5612,0.7021,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-02,-0.5909,0.639,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-03,-0.7189,0.5525,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-04,-0.879,0.4692,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-05,-1.0154,0.3896,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-06,-1.0699,0.3146,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-07,-1.152,0.2387,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-08,-1.2898,0.1533,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-09,-1.4217,0.0647,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-10,-1.6693,-0.0174,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-11,-1.8182,-0.0701,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-12,-1.834,-0.1222,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-13,-1.7109,-0.1753,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-14,-1.5393,-0.2265,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-15,-1.356,-0.2745,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-16,-1.1169,-0.3202,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-17,-0.9843,-0.3675,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-18,-0.8863,-0.4125,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-19,-0.7353,-0.4476,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-20,-0.6149,-0.4666,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-21,-0.5351,-0.4818,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-22,-0.3677,-0.4948,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-23,-0.1528,-0.5106,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-24,0.0304,-0.5217,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-25,0.1865,-0.5297,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-26,0.2885,-0.5645,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-27,0.2915,-0.5962,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-28,0.1777,-0.628,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-29,0.1033,-0.6592,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-30,0.0641,-0.6894,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-08-31,-0.0248,-0.714,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-01,-0.0874,-0.728,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-02,-0.0919,-0.7405,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-03,-0.0653,-0.7589,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-04,0.0736,-0.7906,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-05,0.2199,-0.8214,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-06,0.3532,-0.8497,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-07,0.439,-0.8754,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-08,0.4846,-0.8988,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-09,0.51,-0.9232,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-10,0.5308,-0.9464,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-11,0.5716,-0.9678,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-12,0.6276,-0.9865,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-13,0.6253,-1.003,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-14,0.661,-1.0192,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-15,0.7269,-1.039,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-16,0.7885,-1.0657,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-17,0.861,-1.09,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-18,0.8986,-1.1124,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-19,0.9465,-1.0951,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-20,1.0419,-1.0627,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-21,1.0832,-1.0342,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-22,1.1542,-1.0073,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-23,1.1727,-0.988,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-24,1.1829,-0.9647,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-25,1.245,-0.9377,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-26,1.3594,-0.911,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-27,1.4759,-0.886,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-28,1.5848,-0.8681,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-29,1.6663,-0.8442,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-09-30,1.7451,-0.8136,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-10-01,1.8468,-0.7753,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-10-02,1.9718,-0.7278,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-10-03,2.1667,-0.6674,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-10-04,2.2389,-0.6618,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-10-05,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-10-06,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-10-07,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-10-08,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-10-09,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-10-10,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-10-11,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,2025-10-12,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,seasonal,,,,R (printed),-0.4063,-0.758,0.2028,91.0,,,
+a,AquaSpy,2025,10-60 cm,event,2025-06-29,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-06-30,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-01,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-02,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-03,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-04,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-05,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-06,-1.026,-0.0347,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-07,-0.455,0.6624,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-08,0.3319,0.819,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-09,0.2148,1.3191,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-10,-0.5517,0.3773,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-11,-1.6296,0.3462,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-12,0.9288,0.331,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-13,1.0309,0.9127,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-14,-0.5985,-0.2038,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-15,-0.8182,-0.5411,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-16,-0.4837,-1.2582,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-17,-1.5829,-1.3029,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-18,-1.9816,-1.6328,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-19,-0.3201,-2.236,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-20,-0.0669,-2.46,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-21,0.4956,1.4323,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-22,2.0553,1.7849,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-23,1.666,1.4118,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-24,0.2064,0.5487,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-25,-0.176,-0.2653,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-26,0.4255,1.8031,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-27,-0.4192,0.8543,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-28,-0.8836,0.0503,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-29,-1.3675,-0.7874,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-30,-1.1572,-0.8546,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-07-31,-0.373,0.6601,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-01,1.01,1.1728,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-02,3.2434,0.3317,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-03,2.2883,0.2804,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-04,1.2284,0.0186,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-05,0.4723,0.3714,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-06,-0.3742,0.2739,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-07,-1.0186,0.0151,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-08,-1.2399,-0.0604,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-09,0.123,0.1771,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-10,-0.186,-0.0257,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-11,-1.1999,-0.4221,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-12,-1.1915,-0.6569,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-13,-0.5274,-1.0738,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-14,-1.1019,-1.3774,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-15,-1.577,-1.1242,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-16,-0.4774,-1.1435,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-17,-0.2257,-1.3637,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-18,0.1294,1.5988,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-19,0.8294,1.0365,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-20,1.9832,0.8198,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-21,1.7579,0.4874,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-22,1.0341,0.1238,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-23,1.3196,-0.2329,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-24,0.6839,-0.7494,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-25,-0.5885,-1.2467,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-26,-1.034,-0.6729,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-27,-1.5258,0.7735,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-28,-1.2505,0.6245,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-29,-0.1949,0.4083,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-30,0.3074,0.2237,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-08-31,1.2535,0.5723,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-01,1.2833,0.4495,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-02,0.8994,0.1372,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-03,0.1755,-0.209,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-04,-0.5198,-0.3279,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-05,-0.1977,-0.4823,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-06,-0.3335,-0.624,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-07,-0.691,-0.2561,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-08,-0.7721,0.5091,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-09,-0.9984,0.3109,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-10,-0.87,0.1183,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-11,0.3587,-0.0101,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-12,0.5722,-0.1507,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-13,1.3497,-0.2057,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-14,1.029,-0.1882,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-15,1.1827,0.3748,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-16,0.7661,0.2293,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-17,0.2299,0.1554,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-18,-0.193,0.029,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-19,-0.5542,-0.1475,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-20,-1.0929,-0.5291,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-21,-0.5364,-1.0604,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-22,-0.4057,-1.5052,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-23,-0.5245,-1.8382,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-24,-0.5657,-2.1186,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-25,-1.0265,-2.4886,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-26,0.2863,1.5263,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-27,1.1802,2.7519,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-28,0.995,1.9955,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-29,1.0906,1.5413,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-09-30,0.4085,0.8523,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-10-01,-0.1787,0.6804,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-10-02,0.0425,0.4823,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-10-03,0.2738,-0.3065,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-10-04,-0.0782,-0.5913,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-10-05,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-10-06,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-10-07,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-10-08,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-10-09,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-10-10,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-10-11,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,2025-10-12,,,,,,,,,,
+a,AquaSpy,2025,10-60 cm,event,,,,R (printed),0.4837,0.3255,0.6239,91.0,,,
+b,Dryland,2023,10 cm,,,,,probe event variance share,0.1583,0.0669,0.2691,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,Dryland,2024,10 cm,,,,,probe event variance share,0.2351,0.1132,0.3926,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,Water Schedule,2023,10 cm,,,,,probe event variance share,0.5333,0.2278,0.7882,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,Water Schedule,2024,10 cm,,,,,probe event variance share,0.2049,0.0975,0.3919,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,Water Schedule,2025,10 cm,,,,,probe event variance share,0.6645,0.5236,0.9124,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,AquaSpy,2023,10 cm,,,,,probe event variance share,0.5296,0.2606,0.6136,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,AquaSpy,2024,10 cm,,,,,probe event variance share,0.5804,0.2361,0.8617,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,AquaSpy,2025,10 cm,,,,,probe event variance share,0.7777,0.5314,0.9096,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,Dryland,2023,10-60 cm,,,,,probe event variance share,0.0948,0.0293,0.2443,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,Dryland,2024,10-60 cm,,,,,probe event variance share,0.051,0.0184,0.1278,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,Dryland,2025,10-60 cm,,,,,probe event variance share,0.1407,0.0847,0.1503,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,Water Schedule,2023,10-60 cm,,,,,probe event variance share,0.1974,0.0607,0.3721,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,Water Schedule,2024,10-60 cm,,,,,probe event variance share,0.1297,0.0488,0.2626,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,Water Schedule,2025,10-60 cm,,,,,probe event variance share,0.1584,0.099,0.2802,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,AquaSpy,2023,10-60 cm,,,,,probe event variance share,0.2141,0.084,0.4222,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,AquaSpy,2024,10-60 cm,,,,,probe event variance share,0.342,0.1198,0.5515,,estimate W15; ci_lo/ci_hi = W7/W31,,
+b,AquaSpy,2025,10-60 cm,,,,,probe event variance share,0.4547,0.211,0.7668,,estimate W15; ci_lo/ci_hi = W7/W31,,
+c,Dryland,2023,10 cm,seasonal,,,,R plot-season,0.864,0.5952,0.9342,90.0,,SMAP L4,15.0
+c,Dryland,2024,10 cm,seasonal,,,,R plot-season,0.8613,0.5686,0.9457,91.0,,SMAP L4,15.0
+c,Water Schedule,2023,10 cm,seasonal,,,,R plot-season,-0.1781,-0.6433,0.4052,90.0,,SMAP L4,15.0
+c,Water Schedule,2024,10 cm,seasonal,,,,R plot-season,0.8597,0.6783,0.9409,91.0,,SMAP L4,15.0
+c,Water Schedule,2025,10 cm,seasonal,,,,R plot-season,0.9251,0.2191,0.9622,92.0,,SMAP L4,15.0
+c,AquaSpy,2023,10 cm,seasonal,,,,R plot-season,-0.5627,-0.8246,-0.0255,90.0,,SMAP L4,15.0
+c,AquaSpy,2024,10 cm,seasonal,,,,R plot-season,0.7383,0.3752,0.8817,91.0,,SMAP L4,15.0
+c,AquaSpy,2025,10 cm,seasonal,,,,R plot-season,0.5171,0.0969,0.8552,91.0,,SMAP L4,15.0
+c,rainfed - irrigated,,10 cm,seasonal,,,,dR (paired),0.2986,0.1582,0.452,,gap filled,SMAP L4,15.0
+c,rainfed,,10 cm,seasonal,,,,R pooled,0.7996,0.6649,0.8889,181.0,,SMAP L4,15.0
+c,irrigated,,10 cm,seasonal,,,,R pooled,0.501,0.3542,0.6129,545.0,,SMAP L4,15.0
+c,Dryland,2023,10 cm,event,,,,R plot-season,0.592,0.4472,0.7,90.0,,SMAP L4,15.0
+c,Dryland,2024,10 cm,event,,,,R plot-season,0.6835,0.5033,0.8003,91.0,,SMAP L4,15.0
+c,Water Schedule,2023,10 cm,event,,,,R plot-season,0.6464,0.4996,0.7601,90.0,,SMAP L4,15.0
+c,Water Schedule,2024,10 cm,event,,,,R plot-season,0.6854,0.4665,0.8201,91.0,,SMAP L4,15.0
+c,Water Schedule,2025,10 cm,event,,,,R plot-season,0.6073,0.4054,0.7466,92.0,,SMAP L4,15.0
+c,AquaSpy,2023,10 cm,event,,,,R plot-season,0.7397,0.6526,0.8081,90.0,,SMAP L4,15.0
+c,AquaSpy,2024,10 cm,event,,,,R plot-season,0.524,0.2664,0.685,91.0,,SMAP L4,15.0
+c,AquaSpy,2025,10 cm,event,,,,R plot-season,0.4692,0.2286,0.64,91.0,,SMAP L4,15.0
+c,rainfed - irrigated,,10 cm,event,,,,dR (paired),0.0449,-0.0301,0.1109,,gap outlined,SMAP L4,15.0
+c,rainfed,,10 cm,event,,,,R pooled,0.6459,0.5261,0.7366,181.0,,SMAP L4,15.0
+c,irrigated,,10 cm,event,,,,R pooled,0.6011,0.4961,0.6889,545.0,,SMAP L4,15.0
+c,rainfed,,10 cm,seasonal,,,,R pooled (window line),0.7776,,,,,SMAP L4,7.0
+c,rainfed,,10 cm,event,,,,R pooled (window line),0.6564,,,,,SMAP L4,7.0
+c,rainfed,,10 cm,seasonal,,,,R pooled (window line),0.8809,,,,,SMAP L4,31.0
+c,rainfed,,10 cm,event,,,,R pooled (window line),0.656,,,,,SMAP L4,31.0
+c,irrigated,,10 cm,seasonal,,,,R pooled (window line),0.5343,,,,,SMAP L4,7.0
+c,irrigated,,10 cm,event,,,,R pooled (window line),0.5813,,,,,SMAP L4,7.0
+c,irrigated,,10 cm,seasonal,,,,R pooled (window line),0.5285,,,,,SMAP L4,31.0
+c,irrigated,,10 cm,event,,,,R pooled (window line),0.6096,,,,,SMAP L4,31.0
+c,Dryland,2023,10 cm,seasonal,,,,R plot-season,-0.1531,-0.6089,0.4404,90.0,,ERA5-Land,15.0
+c,Dryland,2024,10 cm,seasonal,,,,R plot-season,0.8922,0.6861,0.9664,91.0,,ERA5-Land,15.0
+c,Water Schedule,2023,10 cm,seasonal,,,,R plot-season,0.7247,0.4288,0.8726,90.0,,ERA5-Land,15.0
+c,Water Schedule,2024,10 cm,seasonal,,,,R plot-season,0.8542,0.6205,0.9757,91.0,,ERA5-Land,15.0
+c,Water Schedule,2025,10 cm,seasonal,,,,R plot-season,0.7748,-0.0258,0.889,92.0,,ERA5-Land,15.0
+c,AquaSpy,2023,10 cm,seasonal,,,,R plot-season,0.6956,0.2634,0.875,90.0,,ERA5-Land,15.0
+c,AquaSpy,2024,10 cm,seasonal,,,,R plot-season,0.7306,0.3672,0.8635,91.0,,ERA5-Land,15.0
+c,AquaSpy,2025,10 cm,seasonal,,,,R plot-season,0.5577,0.1982,0.8305,91.0,,ERA5-Land,15.0
+c,rainfed - irrigated,,10 cm,seasonal,,,,dR (paired),-0.0511,-0.2454,0.1223,,gap outlined,ERA5-Land,15.0
+c,rainfed,,10 cm,seasonal,,,,R pooled,0.5778,0.3744,0.7292,181.0,,ERA5-Land,15.0
+c,irrigated,,10 cm,seasonal,,,,R pooled,0.6289,0.523,0.7111,545.0,,ERA5-Land,15.0
+c,Dryland,2023,10 cm,event,,,,R plot-season,0.6999,0.5508,0.8317,90.0,,ERA5-Land,15.0
+c,Dryland,2024,10 cm,event,,,,R plot-season,0.7054,0.473,0.8567,91.0,,ERA5-Land,15.0
+c,Water Schedule,2023,10 cm,event,,,,R plot-season,0.7368,0.6203,0.846,90.0,,ERA5-Land,15.0
+c,Water Schedule,2024,10 cm,event,,,,R plot-season,0.5798,0.3343,0.7447,91.0,,ERA5-Land,15.0
+c,Water Schedule,2025,10 cm,event,,,,R plot-season,0.6126,0.4047,0.7648,92.0,,ERA5-Land,15.0
+c,AquaSpy,2023,10 cm,event,,,,R plot-season,0.8273,0.7509,0.8963,90.0,,ERA5-Land,15.0
+c,AquaSpy,2024,10 cm,event,,,,R plot-season,0.4724,0.1523,0.7006,91.0,,ERA5-Land,15.0
+c,AquaSpy,2025,10 cm,event,,,,R plot-season,0.4872,0.2673,0.6704,91.0,,ERA5-Land,15.0
+c,rainfed - irrigated,,10 cm,event,,,,dR (paired),0.1363,0.0492,0.2174,,gap filled,ERA5-Land,15.0
+c,rainfed,,10 cm,event,,,,R pooled,0.702,0.5546,0.818,181.0,,ERA5-Land,15.0
+c,irrigated,,10 cm,event,,,,R pooled,0.5656,0.4406,0.6677,545.0,,ERA5-Land,15.0
+c,rainfed,,10 cm,seasonal,,,,R pooled (window line),0.5874,,,,,ERA5-Land,7.0
+c,rainfed,,10 cm,event,,,,R pooled (window line),0.7323,,,,,ERA5-Land,7.0
+c,rainfed,,10 cm,seasonal,,,,R pooled (window line),0.6381,,,,,ERA5-Land,31.0
+c,rainfed,,10 cm,event,,,,R pooled (window line),0.6407,,,,,ERA5-Land,31.0
+c,irrigated,,10 cm,seasonal,,,,R pooled (window line),0.6037,,,,,ERA5-Land,7.0
+c,irrigated,,10 cm,event,,,,R pooled (window line),0.564,,,,,ERA5-Land,7.0
+c,irrigated,,10 cm,seasonal,,,,R pooled (window line),0.7107,,,,,ERA5-Land,31.0
+c,irrigated,,10 cm,event,,,,R pooled (window line),0.5327,,,,,ERA5-Land,31.0
+c,Dryland,2023,10 cm,seasonal,,,,R plot-season,-0.2551,-0.643,0.283,90.0,,GLDAS-Noah,15.0
+c,Dryland,2024,10 cm,seasonal,,,,R plot-season,0.8631,0.5853,0.9376,91.0,,GLDAS-Noah,15.0
+c,Water Schedule,2023,10 cm,seasonal,,,,R plot-season,0.2878,-0.3706,0.7274,90.0,,GLDAS-Noah,15.0
+c,Water Schedule,2024,10 cm,seasonal,,,,R plot-season,0.866,0.6929,0.9447,91.0,,GLDAS-Noah,15.0
+c,Water Schedule,2025,10 cm,seasonal,,,,R plot-season,0.8608,-0.0978,0.9446,92.0,,GLDAS-Noah,15.0
+c,AquaSpy,2023,10 cm,seasonal,,,,R plot-season,0.3074,-0.413,0.774,90.0,,GLDAS-Noah,15.0
+c,AquaSpy,2024,10 cm,seasonal,,,,R plot-season,0.761,0.4721,0.8937,91.0,,GLDAS-Noah,15.0
+c,AquaSpy,2025,10 cm,seasonal,,,,R plot-season,0.2069,-0.7025,0.7605,91.0,,GLDAS-Noah,15.0
+c,rainfed - irrigated,,10 cm,seasonal,,,,dR (paired),-0.0327,-0.2522,0.1613,,gap outlined,GLDAS-Noah,15.0
+c,rainfed,,10 cm,seasonal,,,,R pooled,0.5466,0.3258,0.7191,181.0,,GLDAS-Noah,15.0
+c,irrigated,,10 cm,seasonal,,,,R pooled,0.5794,0.4332,0.684,545.0,,GLDAS-Noah,15.0
+c,Dryland,2023,10 cm,event,,,,R plot-season,0.4838,0.2811,0.6677,90.0,,GLDAS-Noah,15.0
+c,Dryland,2024,10 cm,event,,,,R plot-season,0.4508,0.234,0.6239,91.0,,GLDAS-Noah,15.0
+c,Water Schedule,2023,10 cm,event,,,,R plot-season,0.5535,0.3918,0.6909,90.0,,GLDAS-Noah,15.0
+c,Water Schedule,2024,10 cm,event,,,,R plot-season,0.3099,0.1644,0.4446,91.0,,GLDAS-Noah,15.0
+c,Water Schedule,2025,10 cm,event,,,,R plot-season,0.1864,-0.051,0.4623,92.0,,GLDAS-Noah,15.0
+c,AquaSpy,2023,10 cm,event,,,,R plot-season,0.5651,0.4046,0.6943,90.0,,GLDAS-Noah,15.0
+c,AquaSpy,2024,10 cm,event,,,,R plot-season,0.2236,0.0337,0.3728,91.0,,GLDAS-Noah,15.0
+c,AquaSpy,2025,10 cm,event,,,,R plot-season,0.0667,-0.2564,0.4142,91.0,,GLDAS-Noah,15.0
+c,rainfed - irrigated,,10 cm,event,,,,dR (paired),0.1665,0.0363,0.2911,,gap filled,GLDAS-Noah,15.0
+c,rainfed,,10 cm,event,,,,R pooled,0.4613,0.3114,0.5913,181.0,,GLDAS-Noah,15.0
+c,irrigated,,10 cm,event,,,,R pooled,0.2948,0.1776,0.4079,545.0,,GLDAS-Noah,15.0
+c,rainfed,,10 cm,seasonal,,,,R pooled (window line),0.5344,,,,,GLDAS-Noah,7.0
+c,rainfed,,10 cm,event,,,,R pooled (window line),0.3915,,,,,GLDAS-Noah,7.0
+c,rainfed,,10 cm,seasonal,,,,R pooled (window line),0.6397,,,,,GLDAS-Noah,31.0
+c,rainfed,,10 cm,event,,,,R pooled (window line),0.4379,,,,,GLDAS-Noah,31.0
+c,irrigated,,10 cm,seasonal,,,,R pooled (window line),0.534,,,,,GLDAS-Noah,7.0
+c,irrigated,,10 cm,event,,,,R pooled (window line),0.2192,,,,,GLDAS-Noah,7.0
+c,irrigated,,10 cm,seasonal,,,,R pooled (window line),0.6554,,,,,GLDAS-Noah,31.0
+c,irrigated,,10 cm,event,,,,R pooled (window line),0.3109,,,,,GLDAS-Noah,31.0
+c,Dryland,2023,10-60 cm,seasonal,,,,R plot-season,0.7999,0.3755,0.9422,90.0,,SMAP L4,15.0
+c,Dryland,2024,10-60 cm,seasonal,,,,R plot-season,0.9619,0.896,0.9865,91.0,,SMAP L4,15.0
+c,Dryland,2025,10-60 cm,seasonal,,,,R plot-season,0.9433,0.3189,0.9892,68.0,,SMAP L4,15.0
+c,Water Schedule,2023,10-60 cm,seasonal,,,,R plot-season,0.1571,-0.4717,0.7048,90.0,,SMAP L4,15.0
+c,Water Schedule,2024,10-60 cm,seasonal,,,,R plot-season,0.9587,0.8927,0.9825,91.0,,SMAP L4,15.0
+c,Water Schedule,2025,10-60 cm,seasonal,,,,R plot-season,0.8322,0.1536,0.9788,92.0,,SMAP L4,15.0
+c,AquaSpy,2023,10-60 cm,seasonal,,,,R plot-season,0.2237,-0.5512,0.7683,90.0,,SMAP L4,15.0
+c,AquaSpy,2024,10-60 cm,seasonal,,,,R plot-season,0.9188,0.7558,0.9658,91.0,,SMAP L4,15.0
+c,AquaSpy,2025,10-60 cm,seasonal,,,,R plot-season,-0.4063,-0.758,0.2028,91.0,,SMAP L4,15.0
+c,rainfed - irrigated,,10-60 cm,seasonal,,,,dR (paired),0.1948,0.1151,0.3021,,gap filled,SMAP L4,15.0
+c,rainfed,,10-60 cm,seasonal,,,,R pooled,0.8326,0.7621,0.8969,249.0,,SMAP L4,15.0
+c,irrigated,,10-60 cm,seasonal,,,,R pooled,0.6378,0.4981,0.7316,545.0,,SMAP L4,15.0
+c,Dryland,2023,10-60 cm,event,,,,R plot-season,0.7525,0.6192,0.8963,90.0,,SMAP L4,15.0
+c,Dryland,2024,10-60 cm,event,,,,R plot-season,0.8475,0.7328,0.914,91.0,,SMAP L4,15.0
+c,Dryland,2025,10-60 cm,event,,,,R plot-season,0.3297,-0.1075,0.8332,67.0,,SMAP L4,15.0
+c,Water Schedule,2023,10-60 cm,event,,,,R plot-season,0.8048,0.6681,0.8923,90.0,,SMAP L4,15.0
+c,Water Schedule,2024,10-60 cm,event,,,,R plot-season,0.8094,0.6359,0.8915,91.0,,SMAP L4,15.0
+c,Water Schedule,2025,10-60 cm,event,,,,R plot-season,0.659,0.4852,0.7783,92.0,,SMAP L4,15.0
+c,AquaSpy,2023,10-60 cm,event,,,,R plot-season,0.8351,0.7247,0.9034,90.0,,SMAP L4,15.0
+c,AquaSpy,2024,10-60 cm,event,,,,R plot-season,0.7658,0.4372,0.881,91.0,,SMAP L4,15.0
+c,AquaSpy,2025,10-60 cm,event,,,,R plot-season,0.4837,0.3255,0.6239,91.0,,SMAP L4,15.0
+c,rainfed - irrigated,,10-60 cm,event,,,,dR (paired),-0.0164,-0.1276,0.0959,,gap outlined,SMAP L4,15.0
+c,rainfed,,10-60 cm,event,,,,R pooled,0.7334,0.5836,0.8453,248.0,,SMAP L4,15.0
+c,irrigated,,10-60 cm,event,,,,R pooled,0.7498,0.6427,0.8175,545.0,,SMAP L4,15.0
+c,rainfed,,10-60 cm,seasonal,,,,R pooled (window line),0.8211,,,,,SMAP L4,7.0
+c,rainfed,,10-60 cm,event,,,,R pooled (window line),0.7125,,,,,SMAP L4,7.0
+c,rainfed,,10-60 cm,seasonal,,,,R pooled (window line),0.8622,,,,,SMAP L4,31.0
+c,rainfed,,10-60 cm,event,,,,R pooled (window line),0.7294,,,,,SMAP L4,31.0
+c,irrigated,,10-60 cm,seasonal,,,,R pooled (window line),0.6306,,,,,SMAP L4,7.0
+c,irrigated,,10-60 cm,event,,,,R pooled (window line),0.6922,,,,,SMAP L4,7.0
+c,irrigated,,10-60 cm,seasonal,,,,R pooled (window line),0.6571,,,,,SMAP L4,31.0
+c,irrigated,,10-60 cm,event,,,,R pooled (window line),0.7208,,,,,SMAP L4,31.0
+c,Dryland,2023,10-60 cm,seasonal,,,,R plot-season,-0.2023,-0.8722,0.6369,90.0,,ERA5-Land,15.0
+c,Dryland,2024,10-60 cm,seasonal,,,,R plot-season,0.858,0.5856,0.9693,91.0,,ERA5-Land,15.0
+c,Dryland,2025,10-60 cm,seasonal,,,,R plot-season,0.9127,0.1001,0.9795,68.0,,ERA5-Land,15.0
+c,Water Schedule,2023,10-60 cm,seasonal,,,,R plot-season,0.3922,-0.2972,0.9311,90.0,,ERA5-Land,15.0
+c,Water Schedule,2024,10-60 cm,seasonal,,,,R plot-season,0.8823,0.6775,0.9667,91.0,,ERA5-Land,15.0
+c,Water Schedule,2025,10-60 cm,seasonal,,,,R plot-season,0.7803,-0.0289,0.9687,92.0,,ERA5-Land,15.0
+c,AquaSpy,2023,10-60 cm,seasonal,,,,R plot-season,0.2306,-0.5425,0.8627,90.0,,ERA5-Land,15.0
+c,AquaSpy,2024,10-60 cm,seasonal,,,,R plot-season,0.8557,0.6276,0.9311,91.0,,ERA5-Land,15.0
+c,AquaSpy,2025,10-60 cm,seasonal,,,,R plot-season,-0.482,-0.8115,0.1649,91.0,,ERA5-Land,15.0
+c,rainfed - irrigated,,10-60 cm,seasonal,,,,dR (paired),-0.0159,-0.1218,0.1026,,gap outlined,ERA5-Land,15.0
+c,rainfed,,10-60 cm,seasonal,,,,R pooled,0.5503,0.3694,0.731,249.0,,ERA5-Land,15.0
+c,irrigated,,10-60 cm,seasonal,,,,R pooled,0.5662,0.4102,0.6943,545.0,,ERA5-Land,15.0
+c,Dryland,2023,10-60 cm,event,,,,R plot-season,0.7088,0.5271,0.8856,90.0,,ERA5-Land,15.0
+c,Dryland,2024,10-60 cm,event,,,,R plot-season,0.8136,0.6307,0.9054,91.0,,ERA5-Land,15.0
+c,Dryland,2025,10-60 cm,event,,,,R plot-season,0.015,-0.3353,0.5383,67.0,,ERA5-Land,15.0
+c,Water Schedule,2023,10-60 cm,event,,,,R plot-season,0.7751,0.6219,0.8912,90.0,,ERA5-Land,15.0
+c,Water Schedule,2024,10-60 cm,event,,,,R plot-season,0.7926,0.5869,0.8916,91.0,,ERA5-Land,15.0
+c,Water Schedule,2025,10-60 cm,event,,,,R plot-season,0.507,0.344,0.6856,92.0,,ERA5-Land,15.0
+c,AquaSpy,2023,10-60 cm,event,,,,R plot-season,0.8048,0.6803,0.9046,90.0,,ERA5-Land,15.0
+c,AquaSpy,2024,10-60 cm,event,,,,R plot-season,0.7855,0.522,0.8953,91.0,,ERA5-Land,15.0
+c,AquaSpy,2025,10-60 cm,event,,,,R plot-season,0.4084,0.1988,0.6306,91.0,,ERA5-Land,15.0
+c,rainfed - irrigated,,10-60 cm,event,,,,dR (paired),-0.0325,-0.1398,0.0772,,gap outlined,ERA5-Land,15.0
+c,rainfed,,10-60 cm,event,,,,R pooled,0.687,0.5302,0.8082,248.0,,ERA5-Land,15.0
+c,irrigated,,10-60 cm,event,,,,R pooled,0.7196,0.5949,0.7978,545.0,,ERA5-Land,15.0
+c,rainfed,,10-60 cm,seasonal,,,,R pooled (window line),0.565,,,,,ERA5-Land,7.0
+c,rainfed,,10-60 cm,event,,,,R pooled (window line),0.688,,,,,ERA5-Land,7.0
+c,rainfed,,10-60 cm,seasonal,,,,R pooled (window line),0.6017,,,,,ERA5-Land,31.0
+c,rainfed,,10-60 cm,event,,,,R pooled (window line),0.7569,,,,,ERA5-Land,31.0
+c,irrigated,,10-60 cm,seasonal,,,,R pooled (window line),0.5791,,,,,ERA5-Land,7.0
+c,irrigated,,10-60 cm,event,,,,R pooled (window line),0.6568,,,,,ERA5-Land,7.0
+c,irrigated,,10-60 cm,seasonal,,,,R pooled (window line),0.6176,,,,,ERA5-Land,31.0
+c,irrigated,,10-60 cm,event,,,,R pooled (window line),0.6958,,,,,ERA5-Land,31.0
+c,Dryland,2023,10-60 cm,seasonal,,,,R plot-season,-0.2401,-0.6862,0.3814,90.0,,GLDAS-Noah,15.0
+c,Dryland,2024,10-60 cm,seasonal,,,,R plot-season,0.9541,0.8569,0.9862,91.0,,GLDAS-Noah,15.0
+c,Dryland,2025,10-60 cm,seasonal,,,,R plot-season,0.9402,0.4394,0.9919,68.0,,GLDAS-Noah,15.0
+c,Water Schedule,2023,10-60 cm,seasonal,,,,R plot-season,0.0604,-0.5249,0.6581,90.0,,GLDAS-Noah,15.0
+c,Water Schedule,2024,10-60 cm,seasonal,,,,R plot-season,0.9483,0.8591,0.9757,91.0,,GLDAS-Noah,15.0
+c,Water Schedule,2025,10-60 cm,seasonal,,,,R plot-season,0.8694,0.2961,0.977,92.0,,GLDAS-Noah,15.0
+c,AquaSpy,2023,10-60 cm,seasonal,,,,R plot-season,0.0392,-0.493,0.6289,90.0,,GLDAS-Noah,15.0
+c,AquaSpy,2024,10-60 cm,seasonal,,,,R plot-season,0.9185,0.7567,0.9757,91.0,,GLDAS-Noah,15.0
+c,AquaSpy,2025,10-60 cm,seasonal,,,,R plot-season,-0.3387,-0.745,0.2137,91.0,,GLDAS-Noah,15.0
+c,rainfed - irrigated,,10-60 cm,seasonal,,,,dR (paired),0.0383,-0.06,0.1535,,gap outlined,GLDAS-Noah,15.0
+c,rainfed,,10-60 cm,seasonal,,,,R pooled,0.6468,0.5046,0.7742,249.0,,GLDAS-Noah,15.0
+c,irrigated,,10-60 cm,seasonal,,,,R pooled,0.6085,0.4796,0.7076,545.0,,GLDAS-Noah,15.0
+c,Dryland,2023,10-60 cm,event,,,,R plot-season,0.5176,0.2807,0.7526,90.0,,GLDAS-Noah,15.0
+c,Dryland,2024,10-60 cm,event,,,,R plot-season,0.5443,0.424,0.7112,91.0,,GLDAS-Noah,15.0
+c,Dryland,2025,10-60 cm,event,,,,R plot-season,0.0542,-0.2754,0.5429,67.0,,GLDAS-Noah,15.0
+c,Water Schedule,2023,10-60 cm,event,,,,R plot-season,0.6145,0.444,0.7559,90.0,,GLDAS-Noah,15.0
+c,Water Schedule,2024,10-60 cm,event,,,,R plot-season,0.4797,0.3366,0.637,91.0,,GLDAS-Noah,15.0
+c,Water Schedule,2025,10-60 cm,event,,,,R plot-season,0.4249,0.2781,0.5644,92.0,,GLDAS-Noah,15.0
+c,AquaSpy,2023,10-60 cm,event,,,,R plot-season,0.6709,0.4936,0.8116,90.0,,GLDAS-Noah,15.0
+c,AquaSpy,2024,10-60 cm,event,,,,R plot-season,0.4808,0.2922,0.6455,91.0,,GLDAS-Noah,15.0
+c,AquaSpy,2025,10-60 cm,event,,,,R plot-season,0.2182,-0.005,0.4473,91.0,,GLDAS-Noah,15.0
+c,rainfed - irrigated,,10-60 cm,event,,,,dR (paired),-0.0068,-0.1414,0.1088,,gap outlined,GLDAS-Noah,15.0
+c,rainfed,,10-60 cm,event,,,,R pooled,0.4815,0.3322,0.6291,248.0,,GLDAS-Noah,15.0
+c,irrigated,,10-60 cm,event,,,,R pooled,0.4883,0.3932,0.5868,545.0,,GLDAS-Noah,15.0
+c,rainfed,,10-60 cm,seasonal,,,,R pooled (window line),0.6433,,,,,GLDAS-Noah,7.0
+c,rainfed,,10-60 cm,event,,,,R pooled (window line),0.4432,,,,,GLDAS-Noah,7.0
+c,rainfed,,10-60 cm,seasonal,,,,R pooled (window line),0.6952,,,,,GLDAS-Noah,31.0
+c,rainfed,,10-60 cm,event,,,,R pooled (window line),0.5061,,,,,GLDAS-Noah,31.0
+c,irrigated,,10-60 cm,seasonal,,,,R pooled (window line),0.584,,,,,GLDAS-Noah,7.0
+c,irrigated,,10-60 cm,event,,,,R pooled (window line),0.4247,,,,,GLDAS-Noah,7.0
+c,irrigated,,10-60 cm,seasonal,,,,R pooled (window line),0.6583,,,,,GLDAS-Noah,31.0
+c,irrigated,,10-60 cm,event,,,,R pooled (window line),0.46,,,,,GLDAS-Noah,31.0
+legend,,,,,,,,row_extent_mm,,7.6,182.4,,,,
+legend,,,,,,,,row_extent_mm,,24.7,165.3,,,,
+legend,,,,,,,,row_extent_mm,,26.0,164.0,,,,
+legend,,,,,,,,lowest_text_to_first_row_mm,8.5,,,,bottom row y = 6.0 mm,,

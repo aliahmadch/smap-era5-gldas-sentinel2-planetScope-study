@@ -1,0 +1,11 @@
+date_utc,treatment,target,aquaspy_reading_count,n
+2023-09-21,AquaSpy,shallow,76,64
+2023-09-21,AquaSpy,profile,76,64
+2023-09-21,Dryland,shallow,77,65
+2023-09-21,Dryland,profile,77,65
+2023-09-21,Water Schedule,shallow,77,65
+2023-09-21,Water Schedule,profile,77,65
+2025-10-13,Dryland,shallow,83,71
+2025-10-13,Dryland,profile,83,71
+2025-10-13,Water Schedule,shallow,86,74
+2025-10-13,Water Schedule,profile,86,74

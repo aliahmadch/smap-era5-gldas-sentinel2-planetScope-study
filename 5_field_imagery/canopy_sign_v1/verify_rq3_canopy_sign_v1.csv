@@ -1,0 +1,15 @@
+check,result,detail
+"N1 rain, ETo sums 1 Jul-15 Sep recomputed",PASS,"rain [np.float64(47.2), np.float64(81.0), np.float64(166.6), np.float64(331.6)]"
+"N1 irrigation sums recomputed; 2023 irrigated plots missing, not zero",PASS,
+complete dates 16/35/24,PASS,
+NDVI gap recomputed,PASS,"season means [0.008, 0.02, 0.082]"
+between-plot R reproduces stored rq3_robustness_v1,PASS,"[-0.478, -0.713, 0.153]"
+within-plot season R recomputed (scipy),PASS,[]
+trend-removed R recomputed (np.polyfit degree 2),PASS,[]
+4-day change pairs and R recomputed by explicit loop,PASS,[]
+every 95 % CI contains its estimate,PASS,
+CI-excludes-0 flag consistent,PASS,17 of 30
+ridge contributions add to the stored prediction,PASS,max |diff| 3.9e-16
+slopes recomputed (scipy linregress),PASS,[]
+observed anomaly in contributions equals probe anomaly,PASS,
+scale rows: 2 depths x 3 seasons x 5 scales,PASS,
