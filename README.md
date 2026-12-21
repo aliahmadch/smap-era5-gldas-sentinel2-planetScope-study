@@ -1,6 +1,6 @@
 # What neighbours share, and what irrigation adds: soil moisture products and PlanetScope imagery over irrigated potato
 
-Code and data for the article of the same title by Ali Ahmad, Shamas Ur Rehman, Ehtesham Yaseen, Muhammad Saadullah Khan and Aitazaz A. Farooque (submitted to *Remote Sensing of Environment*). The citation will be added here once the article is published.
+Code and data for the article of the same title by Ali Ahmad, Shamas Ur Rehman, Ehtesham Yaseen, Muhammad Saadullah Khan and Aitazaz A. Farooque. The citation will be added here once the article is published.
 
 ## The study in brief
 
